@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-14T12:07:08Z",
-  "total_sources": 8,
-  "succeeded": 8,
+  "run_at": "2026-12-15T12:02:05Z",
+  "total_sources": 9,
+  "succeeded": 9,
   "empty": 0,
   "failed": 0,
   "fallback_used": 0,
-  "fresh_events": 298,
-  "final_events": 90,
+  "fresh_events": 316,
+  "final_events": 84,
   "wrote_events_json": true,
   "published": true,
   "overall_status": "healthy",
@@ -14,12 +14,12 @@
     {
       "name": "331 Club",
       "status": "ok",
-      "fresh_count": 69,
+      "fresh_count": 68,
       "final_count": 14,
       "baseline": 64,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 31.24,
+      "duration_s": 54.11,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -27,12 +27,25 @@
     {
       "name": "Bandsintown Minneapolis",
       "status": "ok",
-      "fresh_count": 29,
-      "final_count": 4,
-      "baseline": 29,
+      "fresh_count": 32,
+      "final_count": 1,
+      "baseline": 30,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 15.78,
+      "duration_s": 43.33,
+      "consecutive_empty": 0,
+      "error": null,
+      "dropped_count": 0
+    },
+    {
+      "name": "First Avenue",
+      "status": "ok",
+      "fresh_count": 19,
+      "final_count": 0,
+      "baseline": 19,
+      "used_fallback": false,
+      "attempts": 1,
+      "duration_s": 11.17,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -45,7 +58,7 @@
       "baseline": 83,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 62.26,
+      "duration_s": 71.98,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -53,12 +66,12 @@
     {
       "name": "Minneapolis Events",
       "status": "ok",
-      "fresh_count": 26,
-      "final_count": 18,
+      "fresh_count": 24,
+      "final_count": 15,
       "baseline": 26,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 52.42,
+      "duration_s": 35.41,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -71,7 +84,7 @@
       "baseline": 21,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 344.93,
+      "duration_s": 73.39,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -80,11 +93,11 @@
       "name": "Nobool Presents",
       "status": "ok",
       "fresh_count": 34,
-      "final_count": 9,
+      "final_count": 10,
       "baseline": 34,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 94.96,
+      "duration_s": 29.97,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -92,12 +105,12 @@
     {
       "name": "Songkick Minneapolis",
       "status": "ok",
-      "fresh_count": 33,
-      "final_count": 32,
+      "fresh_count": 32,
+      "final_count": 31,
       "baseline": 31,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 28.84,
+      "duration_s": 14.5,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -107,10 +120,10 @@
       "status": "ok",
       "fresh_count": 2,
       "final_count": 2,
-      "baseline": 3,
+      "baseline": 2,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 35.72,
+      "duration_s": 15.54,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -122,17 +135,17 @@
     "violations": [],
     "stats": {
       "new": {
+        "count": 84,
+        "unique_venues": 45,
+        "top_venue": "331 Club",
+        "top_venue_share": 0.16666666666666666,
+        "source_url_density": 1.0
+      },
+      "previous": {
         "count": 90,
         "unique_venues": 47,
         "top_venue": "331 Club",
         "top_venue_share": 0.15555555555555556,
-        "source_url_density": 1.0
-      },
-      "previous": {
-        "count": 83,
-        "unique_venues": 44,
-        "top_venue": "331 Club",
-        "top_venue_share": 0.1566265060240964,
         "source_url_density": 1.0
       }
     }
