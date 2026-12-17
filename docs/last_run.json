@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-15T12:02:05Z",
+  "run_at": "2026-12-16T12:02:27Z",
   "total_sources": 9,
   "succeeded": 9,
   "empty": 0,
   "failed": 0,
   "fallback_used": 0,
-  "fresh_events": 316,
-  "final_events": 84,
+  "fresh_events": 335,
+  "final_events": 97,
   "wrote_events_json": true,
   "published": true,
   "overall_status": "healthy",
@@ -14,12 +14,12 @@
     {
       "name": "331 Club",
       "status": "ok",
-      "fresh_count": 68,
+      "fresh_count": 70,
       "final_count": 14,
       "baseline": 64,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 54.11,
+      "duration_s": 29.73,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -27,12 +27,12 @@
     {
       "name": "Bandsintown Minneapolis",
       "status": "ok",
-      "fresh_count": 32,
-      "final_count": 1,
-      "baseline": 30,
+      "fresh_count": 47,
+      "final_count": 13,
+      "baseline": 31,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 43.33,
+      "duration_s": 73.27,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -45,7 +45,7 @@
       "baseline": 19,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 11.17,
+      "duration_s": 38.96,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -58,7 +58,7 @@
       "baseline": 83,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 71.98,
+      "duration_s": 41.26,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -66,12 +66,12 @@
     {
       "name": "Minneapolis Events",
       "status": "ok",
-      "fresh_count": 24,
-      "final_count": 15,
+      "fresh_count": 26,
+      "final_count": 16,
       "baseline": 26,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 35.41,
+      "duration_s": 48.83,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -84,7 +84,7 @@
       "baseline": 21,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 73.39,
+      "duration_s": 64.06,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -97,7 +97,7 @@
       "baseline": 34,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 29.97,
+      "duration_s": 32.73,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -110,7 +110,7 @@
       "baseline": 31,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 14.5,
+      "duration_s": 15.52,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -123,7 +123,7 @@
       "baseline": 2,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 15.54,
+      "duration_s": 53.15,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -135,17 +135,17 @@
     "violations": [],
     "stats": {
       "new": {
+        "count": 97,
+        "unique_venues": 50,
+        "top_venue": "331 Club",
+        "top_venue_share": 0.14432989690721648,
+        "source_url_density": 1.0
+      },
+      "previous": {
         "count": 84,
         "unique_venues": 45,
         "top_venue": "331 Club",
         "top_venue_share": 0.16666666666666666,
-        "source_url_density": 1.0
-      },
-      "previous": {
-        "count": 90,
-        "unique_venues": 47,
-        "top_venue": "331 Club",
-        "top_venue_share": 0.15555555555555556,
         "source_url_density": 1.0
       }
     }
