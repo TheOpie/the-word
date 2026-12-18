@@ -1,14 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T12:01:54Z",
+  "updated_at": "2026-12-18T12:05:49Z",
   "sources": {
     "Minneapolis Events": {
       "runs": [
-        {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 26,
-          "status": "ok"
-        },
         {
           "at": "2026-12-05T12:02:15Z",
           "count": 24,
@@ -73,146 +68,95 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 26,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 26,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
           {
             "name": "Minnesota Wild",
             "dateTime": "2026-12-18T19:00:00",
             "venue": "Grand Casino Arena",
-            "description": "Minnesota Wild NHL hockey game at Grand Casino Arena.",
+            "address": "199 W. Kellogg Blvd",
+            "description": "Professional (NHL) game. VIP Packages available.",
             "sourceUrl": "https://minneapolis.events/sports/minnesota-wild/",
             "imageUrl": "https://api.minneapolis.events/media/minnesota-wild.jpg",
             "tags": [
+              "Hockey",
               "NHL",
-              "Sports",
-              "hockey",
-              "sports"
+              "Sports"
             ]
           },
           {
             "name": "Minnesota Timberwolves",
             "dateTime": "2026-12-18T19:00:00",
             "venue": "Target Center",
-            "description": "Minnesota Timberwolves NBA basketball game at Target Center.",
+            "address": "600 1st Avenue North",
+            "description": "Professional (NBA) game. VIP Packages available.",
             "sourceUrl": "https://minneapolis.events/sports/minnesota-timberwolves/",
             "imageUrl": "https://api.minneapolis.events/media/minnesota-timberwolves.jpg",
             "tags": [
+              "Basketball",
               "NBA",
-              "Sports",
-              "basketball",
-              "sports"
+              "Sports"
             ]
           },
           {
             "name": "Minnesota Vikings",
             "dateTime": "2026-12-20T19:20:00",
             "venue": "US Bank Stadium",
-            "description": "Minnesota Vikings NFL football game at US Bank Stadium.",
+            "description": "Professional (NFL) game. VIP Packages available.",
             "sourceUrl": "https://minneapolis.events/sports/minnesota-vikings/",
             "imageUrl": "https://api.minneapolis.events/media/minnesota-vikings.jpg",
             "tags": [
+              "Football",
               "NFL",
-              "Sports",
-              "football",
-              "sports"
+              "Sports"
             ]
           },
           {
             "name": "Katseye",
             "dateTime": "2027-01-10T20:00:00",
             "venue": "Target Center",
-            "description": "Katseye concert at Target Center.",
+            "address": "600 1st Avenue North",
+            "description": "Concert event at Target Center.",
             "sourceUrl": "https://minneapolis.events/concerts/katseye/",
             "imageUrl": "https://api.minneapolis.events/media/katseye-tickets.jpeg",
             "tags": [
-              "Sports",
-              "concerts"
+              "Concerts",
+              "Sports"
             ]
           },
           {
             "name": "Seth Meyers",
             "dateTime": "2027-01-15T19:00:00",
             "venue": "Orpheum Theatre - Minneapolis",
-            "description": "Seth Meyers comedy show at Orpheum Theatre - Minneapolis.",
+            "description": "Comedy show featuring Seth Meyers.",
             "sourceUrl": "https://minneapolis.events/comedy/seth-meyers/",
             "imageUrl": "https://api.minneapolis.events/media/seth-meyers.jpg",
             "tags": [
               "Comedy",
-              "Theater",
-              "comedy"
+              "Theater"
             ]
           },
           {
             "name": "NCAA Men's Basketball Tournament: Rounds 1 & 2",
             "dateTime": "2027-03-19T00:00:00",
             "venue": "Target Center",
-            "description": "NCAA Men's Basketball Tournament Rounds 1 & 2 at Target Center.",
+            "address": "600 1st Avenue North",
+            "description": "NCAA Men's Basketball Tournament Rounds 1 & 2. Time TBA.",
             "sourceUrl": "https://minneapolis.events/sports/ncaa-mens-basketball-tournament-rounds-1-and-2/",
             "imageUrl": "https://api.minneapolis.events/media/ncaa-men%27s-basketball-tournament:-rounds-1-and-2.jpg",
             "tags": [
+              "Basketball",
               "NCAA",
-              "Sports",
-              "basketball",
-              "sports"
-            ]
-          },
-          {
-            "name": "Minnesota Frost vs. Vancouver Goldeneyes",
-            "dateTime": "2026-12-17T18:00:00",
-            "venue": "Grand Casino Arena",
-            "address": "199 W. Kellogg Blvd",
-            "description": "PWHL hockey matchup between Minnesota Frost and Vancouver Goldeneyes at Grand Casino Arena.",
-            "sourceUrl": "https://minneapolis.events/tickets/minnesota-frost-vs-vancouver-goldeneyes-saint-paul-grand-casino-arena-thursday-december-17-2026-6-00-pm/",
-            "tags": [
-              "PWHL",
-              "Sports",
-              "hockey",
-              "sports"
-            ],
-            "imageUrl": "https://api.minneapolis.events/media/minnesota-pwhl.jpg"
-          },
-          {
-            "name": "The Little Bummer Boy",
-            "dateTime": "2026-12-17T19:30:00",
-            "venue": "Dudley Riggs Theatre",
-            "address": "824 Hennepin Ave",
-            "description": "Theatre performance of The Little Bummer Boy at Dudley Riggs Theatre.",
-            "sourceUrl": "https://minneapolis.events/tickets/the-little-bummer-boy-minneapolis-dudley-riggs-theatre-thursday-december-17-2026-7-30-pm/",
-            "imageUrl": "https://api.minneapolis.events/media/theater-shows.jpeg",
-            "tags": [
-              "theatre"
-            ]
-          },
-          {
-            "name": "Kermet Apio",
-            "dateTime": "2026-12-17T20:00:00",
-            "venue": "Acme Comedy Company",
-            "address": "708 North 1st Street",
-            "description": "Comedy performance by Kermet Apio at Acme Comedy Company.",
-            "sourceUrl": "https://minneapolis.events/tickets/kermet-apio-minneapolis-acme-comedy-company-thursday-december-17-2026-8-00-pm/",
-            "imageUrl": "https://api.minneapolis.events/media/comedy.jpeg",
-            "tags": [
-              "Comedy",
-              "comedy"
-            ]
-          },
-          {
-            "name": "Minnesota Orchestra: Handel's Messiah",
-            "dateTime": "2026-12-18T19:00:00",
-            "venue": "Orchestra Hall - MN",
-            "address": "1111 Nicollet Mall",
-            "description": "Minnesota Orchestra performs Handel's Messiah at Orchestra Hall.",
-            "sourceUrl": "https://minneapolis.events/tickets/minnesota-orchestra-handels-messiah-minneapolis-orchestra-hall-mn-friday-december-18-2026-7-00-pm/",
-            "imageUrl": "https://api.minneapolis.events/media/concert.jpeg",
-            "tags": [
-              "Music",
-              "classical",
-              "concerts",
-              "orchestra"
+              "Sports"
             ]
           },
           {
@@ -220,26 +164,40 @@
             "dateTime": "2026-12-18T19:00:00",
             "venue": "Grand Casino Arena",
             "address": "199 W. Kellogg Blvd",
-            "description": "NHL hockey game between Minnesota Wild and Anaheim Ducks at Grand Casino Arena.",
+            "description": "Professional (NHL) game. High Demand. VIP Packages available. From $76, Avg. price ~ $291.",
             "sourceUrl": "https://minneapolis.events/tickets/minnesota-wild-vs-anaheim-ducks-saint-paul-friday-december-18-2026-700-pm/",
             "tags": [
+              "Hockey",
               "NHL",
-              "Sports",
-              "hockey",
-              "sports"
+              "Sports"
             ],
             "imageUrl": "https://api.minneapolis.events/media/minnesota-wild.jpg"
+          },
+          {
+            "name": "Minnesota Orchestra: Handel's Messiah",
+            "dateTime": "2026-12-18T19:00:00",
+            "venue": "Orchestra Hall - MN",
+            "address": "1111 Nicollet Mall",
+            "description": "New Age concert. Pay Later Available. From $99, Avg. price ~ $220.",
+            "sourceUrl": "https://minneapolis.events/tickets/minnesota-orchestra-handels-messiah-minneapolis-orchestra-hall-mn-friday-december-18-2026-7-00-pm/",
+            "imageUrl": "https://api.minneapolis.events/media/concert.jpeg",
+            "tags": [
+              "Classical",
+              "Concerts",
+              "Music",
+              "New Age"
+            ]
           },
           {
             "name": "Kermet Apio",
             "dateTime": "2026-12-18T19:00:00",
             "venue": "Acme Comedy Company",
             "address": "708 North 1st Street",
-            "description": "Comedy performance by Kermet Apio at Acme Comedy Company.",
+            "description": "Comedy show. From $67, Avg. price ~ $142.",
             "sourceUrl": "https://minneapolis.events/tickets/kermet-apio-minneapolis-acme-comedy-company-friday-december-18-2026-7-00-pm/",
+            "imageUrl": "https://api.minneapolis.events/media/comedy.jpeg",
             "tags": [
-              "Comedy",
-              "comedy"
+              "Comedy"
             ]
           },
           {
@@ -247,13 +205,12 @@
             "dateTime": "2026-12-18T19:00:00",
             "venue": "Target Center",
             "address": "600 1st Avenue North",
-            "description": "NBA basketball game between Minnesota Timberwolves and Los Angeles Lakers at Target Center.",
+            "description": "Professional (NBA) game. VIP Packages available. From $83, Avg. price ~ $340.",
             "sourceUrl": "https://minneapolis.events/tickets/minnesota-timberwolves-vs-los-angeles-lakers-minneapolis-target-center-friday-december-18-2026-7-00-pm/",
             "tags": [
+              "Basketball",
               "NBA",
-              "Sports",
-              "basketball",
-              "sports"
+              "Sports"
             ],
             "imageUrl": "https://api.minneapolis.events/media/minnesota-timberwolves.jpg"
           },
@@ -262,23 +219,10 @@
             "dateTime": "2026-12-18T19:30:00",
             "venue": "Masquerade Dance Theater at Ames Center",
             "address": "12600 Nicollet Avenue",
-            "description": "Theatre performance of Who Brought the Humbug? at Masquerade Dance Theater at Ames Center.",
+            "description": "Theatre event. From $61, Avg. price ~ $120.",
             "sourceUrl": "https://minneapolis.events/tickets/who-brought-the-humbug-burnsville-masquerade-dance-theater-at-ames-center-friday-december-18-2026-7-30-pm/",
             "tags": [
-              "Theater",
-              "theatre"
-            ]
-          },
-          {
-            "name": "Lev Fer",
-            "dateTime": "2026-12-18T19:30:00",
-            "venue": "Rick Bronson's House of Comedy - MN",
-            "address": "408 E Broadway",
-            "description": "Comedy performance by Lev Fer at Rick Bronson's House of Comedy.",
-            "sourceUrl": "https://minneapolis.events/tickets/lev-fer-minneapolis-rick-bronsons-house-of-comedy-mn-friday-december-18-2026-7-30-pm/",
-            "tags": [
-              "Comedy",
-              "comedy"
+              "Theatre"
             ]
           },
           {
@@ -286,11 +230,11 @@
             "dateTime": "2026-12-18T19:30:00",
             "venue": "Pantages Theatre - MN",
             "address": "710 Hennepin Avenue",
-            "description": "Live taping of the MeatEater Podcast at Pantages Theatre.",
+            "description": "Taped Program (TV / Radio). Best Value. From $19, Avg. price ~ $67.",
             "sourceUrl": "https://minneapolis.events/tickets/meateater-podcast-live-minneapolis-pantages-theatre-mn-friday-december-18-2026-7-30-pm/",
             "tags": [
-              "podcast",
-              "shows"
+              "Live Shows",
+              "Podcast"
             ]
           },
           {
@@ -298,38 +242,23 @@
             "dateTime": "2026-12-18T19:30:00",
             "venue": "Wurtele Thrust Stage - Guthrie Theater",
             "address": "818 South Second Street",
-            "description": "Musical/play performance of A Christmas Carol at Wurtele Thrust Stage - Guthrie Theater.",
+            "description": "Musical / Play. Pay Later Available. From $900, Avg. price ~ $1,090.",
             "sourceUrl": "https://minneapolis.events/tickets/a-christmas-carol-minneapolis-wurtele-thrust-stage-guthrie-theater-friday-december-18-2026-7-30-pm/",
             "tags": [
+              "Musicals & Plays",
               "Theater",
-              "musical",
-              "play",
-              "theatre"
+              "Theatre"
             ]
-          },
-          {
-            "name": "Dwayne Perkins",
-            "dateTime": "2026-12-18T20:00:00",
-            "venue": "Camp Bar",
-            "address": "490 N Robert S",
-            "description": "Comedy performance by Dwayne Perkins at Camp Bar.",
-            "sourceUrl": "https://minneapolis.events/tickets/dwayne-perkins-saint-paul-camp-bar-friday-december-18-2026-8-00-pm/",
-            "tags": [
-              "Comedy",
-              "comedy"
-            ],
-            "imageUrl": "https://api.minneapolis.events/media/dwayne-perkins.jpg"
           },
           {
             "name": "Family Dinner",
             "dateTime": "2026-12-18T20:00:00",
             "venue": "Dudley Riggs Theatre - First Floor",
             "address": "824 Hennepin Ave",
-            "description": "Comedy show Family Dinner at Dudley Riggs Theatre - First Floor.",
+            "description": "Comedy show. From $35, Avg. price ~ $40.",
             "sourceUrl": "https://minneapolis.events/tickets/family-dinner-minneapolis-dudley-riggs-theatre-first-floor-friday-december-18-2026-8-00-pm/",
             "tags": [
-              "Comedy",
-              "comedy"
+              "Comedy"
             ]
           },
           {
@@ -337,14 +266,14 @@
             "dateTime": "2026-12-18T21:00:00",
             "venue": "Skyway Theatre - The Loft",
             "address": "711 Hennepin Avenue",
-            "description": "Techno/electronic concert by Vampa at Skyway Theatre - The Loft.",
+            "description": "Techno / Electronic concert. From $30, Avg. price ~ $46.",
             "sourceUrl": "https://minneapolis.events/tickets/vampa-minneapolis-skyway-theatre-the-loft-friday-december-18-2026-9-00-pm/",
             "tags": [
+              "Concerts",
               "DJ/Electronic",
+              "Electronic",
               "Music",
-              "concerts",
-              "electronic",
-              "techno"
+              "Techno"
             ],
             "imageUrl": "https://api.minneapolis.events/media/vampa.jpg"
           },
@@ -353,36 +282,10 @@
             "dateTime": "2026-12-18T21:30:00",
             "venue": "Acme Comedy Company",
             "address": "708 North 1st Street",
-            "description": "Comedy performance by Kermet Apio at Acme Comedy Company.",
+            "description": "Comedy show. From $56, Avg. price ~ $146.",
             "sourceUrl": "https://minneapolis.events/tickets/kermet-apio-minneapolis-acme-comedy-company-friday-december-18-2026-9-30-pm/",
             "tags": [
-              "Comedy",
-              "comedy"
-            ]
-          },
-          {
-            "name": "Lev Fer",
-            "dateTime": "2026-12-18T21:45:00",
-            "venue": "Rick Bronson's House of Comedy - MN",
-            "address": "408 E Broadway",
-            "description": "Comedy performance by Lev Fer at Rick Bronson's House of Comedy.",
-            "sourceUrl": "https://minneapolis.events/tickets/lev-fer-minneapolis-rick-bronsons-house-of-comedy-mn-friday-december-18-2026-9-45-pm/",
-            "tags": [
-              "Comedy",
-              "comedy"
-            ]
-          },
-          {
-            "name": "After Dark! Minnesota's Top Comedy Improv Show",
-            "dateTime": "2026-12-18T22:00:00",
-            "venue": "Camp Bar",
-            "address": "490 N Robert S",
-            "description": "Comedy improv show After Dark! Minnesota's Top Comedy Improv Show at Camp Bar.",
-            "sourceUrl": "https://minneapolis.events/tickets/after-dark-minnesotas-top-comedy-improv-show-saint-paul-camp-bar-friday-december-18-2026-10-00-pm/",
-            "tags": [
-              "Comedy",
-              "comedy",
-              "improv"
+              "Comedy"
             ]
           },
           {
@@ -390,13 +293,12 @@
             "dateTime": "2026-12-19T13:00:00",
             "venue": "Wurtele Thrust Stage - Guthrie Theater",
             "address": "818 South Second Street",
-            "description": "Matinee musical/play performance of A Christmas Carol at Wurtele Thrust Stage - Guthrie Theater.",
+            "description": "Musical / Play. Weekend Event. Pay Later Available. From $900, Avg. price ~ $1,090.",
             "sourceUrl": "https://minneapolis.events/tickets/a-christmas-carol-minneapolis-wurtele-thrust-stage-guthrie-theater-saturday-december-19-2026-1-00-pm/",
             "tags": [
+              "Musicals & Plays",
               "Theater",
-              "musical",
-              "play",
-              "theatre"
+              "Theatre"
             ]
           },
           {
@@ -404,12 +306,12 @@
             "dateTime": "2026-12-19T14:00:00",
             "venue": "State Theatre - MN",
             "address": "805 Hennepin Avenue",
-            "description": "Ballet performance of Loyce Houlton's Nutcracker Fantasy at State Theatre.",
+            "description": "Ballet. Weekend Event. From $60, Avg. price ~ $199.",
             "sourceUrl": "https://minneapolis.events/tickets/loyce-houltons-nutcracker-fantasy-minneapolis-state-theatre-mn-saturday-december-19-2026-2-00-pm/",
             "tags": [
+              "Ballet",
               "Theater",
-              "ballet",
-              "theatre"
+              "Theatre"
             ]
           },
           {
@@ -417,12 +319,98 @@
             "dateTime": "2026-12-19T14:00:00",
             "venue": "Masquerade Dance Theater at Ames Center",
             "address": "12600 Nicollet Avenue",
-            "description": "Matinee theatre performance of Who Brought the Humbug? at Masquerade Dance Theater at Ames Center.",
+            "description": "Theatre. Weekend Event. From $61, Avg. price ~ $138.",
             "sourceUrl": "https://minneapolis.events/tickets/who-brought-the-humbug-burnsville-masquerade-dance-theater-at-ames-center-saturday-december-19-2026-2-00-pm/",
             "tags": [
-              "Theater",
-              "theatre"
+              "Theatre"
             ]
+          },
+          {
+            "name": "All Elite Wrestling: World's End",
+            "dateTime": "2026-12-19T18:00:00",
+            "venue": "Target Center",
+            "address": "600 1st Avenue North",
+            "description": "Wrestling. Weekend Event. From $33, Avg. price ~ $103.",
+            "sourceUrl": "https://minneapolis.events/tickets/all-elite-wrestling-worlds-end-minneapolis-target-center-saturday-december-19-2026-6-00-pm/",
+            "tags": [
+              "Sports",
+              "Wrestling"
+            ],
+            "imageUrl": "https://api.minneapolis.events/media/all-elite-wrestling.jpg"
+          },
+          {
+            "name": "Minnesota Wild vs. Montreal Canadiens",
+            "dateTime": "2026-12-19T18:00:00",
+            "venue": "Grand Casino Arena",
+            "address": "199 W. Kellogg Blvd",
+            "description": "Professional (NHL) game. Weekend Event. Pay Later Available. VIP Packages. From $101, Avg. price ~ $308.",
+            "sourceUrl": "https://minneapolis.events/tickets/minnesota-wild-vs-montreal-canadiens-saint-paul-saturday-december-19-2026-600-pm/",
+            "tags": [
+              "Hockey",
+              "NHL",
+              "Sports"
+            ],
+            "imageUrl": "https://api.minneapolis.events/media/minnesota-wild.jpg"
+          },
+          {
+            "name": "Kermet Apio",
+            "dateTime": "2026-12-19T19:00:00",
+            "venue": "Acme Comedy Company",
+            "address": "708 North 1st Street",
+            "description": "Comedy. Weekend Event. From $68, Avg. price ~ $153.",
+            "sourceUrl": "https://minneapolis.events/tickets/kermet-apio-minneapolis-acme-comedy-company-saturday-december-19-2026-7-00-pm/",
+            "tags": [
+              "Comedy"
+            ]
+          },
+          {
+            "name": "Loyce Houlton's Nutcracker Fantasy",
+            "dateTime": "2026-12-19T19:00:00",
+            "venue": "State Theatre - MN",
+            "address": "805 Hennepin Avenue",
+            "description": "Ballet. Weekend Event. From $46, Avg. price ~ $163.",
+            "sourceUrl": "https://minneapolis.events/tickets/loyce-houltons-nutcracker-fantasy-minneapolis-state-theatre-mn-saturday-december-19-2026-7-00-pm/",
+            "tags": [
+              "Ballet",
+              "Theater",
+              "Theatre"
+            ]
+          },
+          {
+            "name": "Lev Fer",
+            "dateTime": "2026-12-19T19:00:00",
+            "venue": "Rick Bronson's House of Comedy - MN",
+            "address": "408 E Broadway",
+            "description": "Comedy. Weekend Event. From $42, Avg. price ~ $56.",
+            "sourceUrl": "https://minneapolis.events/tickets/lev-fer-minneapolis-rick-bronsons-house-of-comedy-mn-saturday-december-19-2026-7-00-pm/",
+            "tags": [
+              "Comedy"
+            ]
+          },
+          {
+            "name": "A Christmas Carol",
+            "dateTime": "2026-12-19T19:30:00",
+            "venue": "Wurtele Thrust Stage - Guthrie Theater",
+            "address": "818 South Second Street",
+            "description": "Musical / Play. Weekend Event. Pay Later Available. From $900, Avg. price ~ $1,090.",
+            "sourceUrl": "https://minneapolis.events/tickets/a-christmas-carol-minneapolis-wurtele-thrust-stage-guthrie-theater-saturday-december-19-2026-7-30-pm/",
+            "tags": [
+              "Musicals & Plays",
+              "Theater",
+              "Theatre"
+            ]
+          },
+          {
+            "name": "Dwayne Perkins",
+            "dateTime": "2026-12-19T20:00:00",
+            "venue": "Camp Bar",
+            "address": "490 N Robert S",
+            "description": "Comedy. Weekend Event. From $51, Avg. price ~ $90.",
+            "sourceUrl": "https://minneapolis.events/tickets/dwayne-perkins-saint-paul-camp-bar-saturday-december-19-2026-8-00-pm/",
+            "tags": [
+              "Comedy"
+            ],
+            "imageUrl": "https://api.minneapolis.events/media/dwayne-perkins.jpg"
           }
         ]
       }
@@ -757,11 +745,6 @@
     "Songkick Minneapolis": {
       "runs": [
         {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 31,
-          "status": "ok"
-        },
-        {
           "at": "2026-12-05T12:02:15Z",
           "count": 31,
           "status": "ok"
@@ -825,81 +808,17 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 31,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 31,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
-          {
-            "name": "Born of Osiris and Miss May I Downswing and Conviction",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "Cabooze",
-            "address": "Minneapolis, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43363147-born-of-osiris-at-cabooze",
-            "tags": [
-              "metal"
-            ],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/585096/huge_avatar"
-          },
-          {
-            "name": "Sara Evans",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "Mystic Lake Casino Hotel",
-            "address": "Prior Lake, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43391766-sara-evans-at-mystic-lake-casino-hotel",
-            "tags": [
-              "country"
-            ],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/16594/huge_avatar"
-          },
-          {
-            "name": "José James",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "Dakota",
-            "address": "Minneapolis, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43467361-jose-james-at-dakota",
-            "tags": [
-              "jazz"
-            ],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/1060046/huge_avatar"
-          },
-          {
-            "name": "Linu$ Halfway Down, Cheap Bouquet, and Portside Dive",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "7th St. Entry",
-            "address": "Minneapolis, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43468298-linus-at-7th-st-entry",
-            "tags": [],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/80730/huge_avatar"
-          },
-          {
-            "name": "In Lieu and killusonline",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "Zhora Darling",
-            "address": "Minneapolis, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43533663-in-lieu-at-zhora-darling",
-            "tags": [],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/8148893/huge_avatar"
-          },
-          {
-            "name": "Lorie Line",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "JAMF Theatre, Pablo Center at the Confluence",
-            "address": "Eau Claire, WI, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43533876-lorie-line-at-jamf-theatre-pablo-center-at-the-confluence",
-            "tags": [],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/421279/huge_avatar"
-          },
-          {
-            "name": "Tyler Herwig",
-            "dateTime": "2026-12-17T00:00:00",
-            "venue": "PLate on Main",
-            "address": "Prior Lake, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43568169-tyler-herwig-at-plate-on-main",
-            "tags": [],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/10286059/huge_avatar"
-          },
           {
             "name": "Home Free",
             "dateTime": "2026-12-18T00:00:00",
@@ -965,17 +884,6 @@
             "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/10357571/huge_avatar"
           },
           {
-            "name": "Viva Knievel",
-            "dateTime": "2026-12-18T00:00:00",
-            "venue": "First Avenue",
-            "address": "Minneapolis, MN, US",
-            "sourceUrl": "https://www.songkick.com/concerts/43455401-viva-knievel-at-first-avenue",
-            "tags": [
-              "Music"
-            ],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/6680949/huge_avatar"
-          },
-          {
             "name": "Dillinja",
             "dateTime": "2026-12-18T00:00:00",
             "venue": "Uptown VFW (James Ballentine VFW Post 246)",
@@ -1009,6 +917,17 @@
               "Music"
             ],
             "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/23240/huge_avatar"
+          },
+          {
+            "name": "Latrice Royale",
+            "dateTime": "2026-12-18T00:00:00",
+            "venue": "Amsterdam Bar & Hall",
+            "address": "St. Paul, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43581586-latrice-royale-at-amsterdam-bar-and-hall",
+            "tags": [
+              "Music"
+            ],
+            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/6854864/huge_avatar"
           },
           {
             "name": "BARELY ALIVE",
@@ -1136,8 +1055,7 @@
             "sourceUrl": "https://www.songkick.com/concerts/43407081-andrew-walesch-at-dakota",
             "tags": [
               "jazz"
-            ],
-            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/6418624/huge_avatar"
+            ]
           },
           {
             "name": "Lorie Line",
@@ -1147,17 +1065,83 @@
             "sourceUrl": "https://www.songkick.com/concerts/43542570-lorie-line-at-delano-performing-arts-center",
             "tags": [],
             "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/421279/huge_avatar"
+          },
+          {
+            "name": "liz draper, Marc Anderson, Jeremy Ylvisaker, and Natalie Nowytski",
+            "dateTime": "2026-12-20T00:00:00",
+            "venue": "Cedar Cultural Centre",
+            "address": "Minneapolis, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43544276-liz-draper-at-cedar-cultural-centre",
+            "tags": [],
+            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/1062674/huge_avatar"
+          },
+          {
+            "name": "Teenage Bottlerocket",
+            "dateTime": "2026-12-20T00:00:00",
+            "venue": "Amsterdam Bar & Hall",
+            "address": "St. Paul, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43581608-teenage-bottlerocket-at-amsterdam-bar-and-hall",
+            "tags": [
+              "Music"
+            ],
+            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/32537/huge_avatar"
+          },
+          {
+            "name": "Blue Violin",
+            "dateTime": "2026-12-21T00:00:00",
+            "venue": "Dr. Charles H. Mayo Presentation Hall, Mayo Civic Center",
+            "address": "Rochester, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43320678-blue-violin-at-dr-charles-h-mayo-presentation-hall-mayo-civic-center",
+            "tags": [],
+            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/9317174/huge_avatar"
+          },
+          {
+            "name": "Andrew Walesch",
+            "dateTime": "2026-12-21T00:00:00",
+            "venue": "Dakota",
+            "address": "Minneapolis, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43407083-andrew-walesch-at-dakota",
+            "tags": [
+              "jazz"
+            ]
+          },
+          {
+            "name": "Gates of Dawn, Kostnatění, Aune Mire, and Pain Apparatus",
+            "dateTime": "2026-12-21T00:00:00",
+            "venue": "Zhora Darling",
+            "address": "Minneapolis, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43466530-gates-of-dawn-at-zhora-darling",
+            "tags": [
+              "metal"
+            ],
+            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/10305168/huge_avatar"
+          },
+          {
+            "name": "The Bad Plus",
+            "dateTime": "2026-12-22T00:00:00",
+            "venue": "Dakota",
+            "address": "Minneapolis, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43446660-bad-plus-at-dakota",
+            "tags": [
+              "jazz"
+            ],
+            "imageUrl": "https://images.sk-static.com/images/media/profile_images/artists/469709/huge_avatar"
+          },
+          {
+            "name": "The Bad Plus",
+            "dateTime": "2026-12-22T00:00:00",
+            "venue": "Dakota",
+            "address": "Minneapolis, MN, US",
+            "sourceUrl": "https://www.songkick.com/concerts/43533928-bad-plus-at-dakota",
+            "tags": [
+              "jazz"
+            ]
           }
         ]
       }
     },
     "Bandsintown Minneapolis": {
       "runs": [
-        {
-          "at": "2026-12-03T12:05:35Z",
-          "count": 28,
-          "status": "ok"
-        },
         {
           "at": "2026-12-04T12:08:29Z",
           "count": 30,
@@ -1222,9 +1206,14 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 0,
           "status": "fallback"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 0,
+          "status": "fallback"
         }
       ],
-      "consecutive_empty": 1,
+      "consecutive_empty": 2,
       "last_known_good": {
         "at": "2026-12-16T12:02:24Z",
         "events": [
@@ -1596,11 +1585,6 @@
     "First Avenue": {
       "runs": [
         {
-          "at": "2026-12-03T12:05:35Z",
-          "count": 16,
-          "status": "ok"
-        },
-        {
           "at": "2026-12-04T12:08:29Z",
           "count": 17,
           "status": "ok"
@@ -1664,16 +1648,22 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 19,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 19,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
           {
             "name": "Angine de Poitrine ⏤ Official Merch Pop Up",
             "dateTime": "2026-12-01T00:00:00",
             "venue": "The Depot Tavern",
+            "description": "Official merch pop-up event for Angine de Poitrine.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-angine-de-poitrine-official-pop-up-tue/",
             "tags": [
               "merch",
@@ -1684,7 +1674,7 @@
             "name": "Angine de Poitrine",
             "dateTime": "2026-12-01T00:00:00",
             "venue": "First Avenue",
-            "description": "SECOND SHOW ADDED with zouz.",
+            "description": "Second show added. Angine de Poitrine performs with zouz.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-angine-de-poitrine-tue/",
             "tags": [
               "Music",
@@ -1695,6 +1685,7 @@
             "name": "Angine de Poitrine ⏤ Official Merch Pop Up",
             "dateTime": "2026-12-02T00:00:00",
             "venue": "The Depot Tavern",
+            "description": "Official merch pop-up event for Angine de Poitrine.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-angine-de-poitrine-official-pop-up-wed/",
             "tags": [
               "merch",
@@ -1705,7 +1696,7 @@
             "name": "Tiny Habits",
             "dateTime": "2026-12-02T00:00:00",
             "venue": "Fine Line",
-            "description": "Tiny Habits — The Keepers Tour with Marie Dresselhuis.",
+            "description": "Tiny Habits — The Keepers Tour, with Marie Dresselhuis.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-tiny-habits/",
             "tags": [
               "Music",
@@ -1717,7 +1708,7 @@
             "name": "Angine de Poitrine",
             "dateTime": "2026-12-02T00:00:00",
             "venue": "First Avenue",
-            "description": "with zouz.",
+            "description": "Angine de Poitrine performs with zouz.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-angine-de-poitrine/",
             "tags": [
               "Music",
@@ -1739,19 +1730,20 @@
             "name": "ABOUT MY FRIEND",
             "dateTime": "2026-12-02T00:00:00",
             "venue": "Turf Club",
-            "description": "Cancelled. Showcase your amazing single friend in a three minute speech! with Jake Luppen.",
+            "description": "Cancelled. Showcase your amazing single friend in a three minute speech! With Jake Luppen.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-about-my-friend/",
             "tags": [
               "Local Bands",
               "Music",
-              "cancelled"
+              "cancelled",
+              "comedy"
             ]
           },
           {
             "name": "Pokey LaFarge",
             "dateTime": "2026-12-03T00:00:00",
             "venue": "Fine Line",
-            "description": "with Jack Klatt.",
+            "description": "Pokey LaFarge performs with Jack Klatt.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-pokey-lafarge/",
             "tags": [
               "Music",
@@ -1762,10 +1754,10 @@
             "name": "HUNNY BEAR",
             "dateTime": "2026-12-03T00:00:00",
             "venue": "7th St Entry",
-            "description": "'Hot Garbage' Album Release. Local Show with Astronomy Town and Heliocene.",
+            "description": "'Hot Garbage' Album Release. Local Show. With Astronomy Town and Heliocene.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-hunny-bear/",
             "tags": [
-              "album-release",
+              "album release",
               "concert",
               "local"
             ]
@@ -1774,7 +1766,7 @@
             "name": "Dillinger Four",
             "dateTime": "2026-12-04T00:00:00",
             "venue": "Turf Club",
-            "description": "Local Show with Mary Jam, Visual Learner and Knife River.",
+            "description": "Local Show. With Mary Jam, Visual Learner and Knife River.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-dillinger-four-fri/",
             "tags": [
               "Local Bands",
@@ -1787,10 +1779,10 @@
             "name": "Chutes",
             "dateTime": "2026-12-04T00:00:00",
             "venue": "7th St Entry",
-            "description": "'Brighter Than Before' Release. Local Show with WHY NOT, bird dog and abalone.",
+            "description": "'Brighter Than Before' Release. Local Show. With WHY NOT, bird dog and abalone.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-chutes/",
             "tags": [
-              "album-release",
+              "album release",
               "concert",
               "local"
             ]
@@ -1799,22 +1791,24 @@
             "name": "DANCE… 4 U: Slayyyter X Charli XCX Night",
             "dateTime": "2026-12-04T00:00:00",
             "venue": "Fine Line",
+            "description": "A Slayyyter X Charli XCX dance night.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-dance-4-u-slayyyter-x-charli-xcx-night/",
             "tags": [
               "Music",
               "Theater",
-              "dance-party"
+              "dance party"
             ]
           },
           {
             "name": "Hot in Herre: 2000s Dance Party",
             "dateTime": "2026-12-04T00:00:00",
             "venue": "First Avenue",
+            "description": "A 2000s dance party at First Avenue.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-hot-in-herre-2000s-dance-party/",
             "tags": [
               "Music",
               "Theater",
-              "dance-party"
+              "dance party"
             ]
           },
           {
@@ -1832,7 +1826,7 @@
             "name": "Pert Near Sandstone",
             "dateTime": "2026-12-05T00:00:00",
             "venue": "First Avenue",
-            "description": "Krampus Jam. Local Show with Feed the Dog, Buffalo Galaxy and Molly Brandt.",
+            "description": "Krampus Jam. Local Show. With Feed the Dog, Buffalo Galaxy and Molly Brandt.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-pert-near-sandstone/",
             "tags": [
               "Music",
@@ -1844,7 +1838,7 @@
             "name": "Dillinger Four",
             "dateTime": "2026-12-05T00:00:00",
             "venue": "Turf Club",
-            "description": "Local Show with Constant Insult, Nature Boys, Toilet Rats and more!",
+            "description": "Local Show. With Constant Insult, Nature Boys, Toilet Rats and more!",
             "sourceUrl": "https://first-avenue.com/event/2026-12-dillinger-four-sat/",
             "tags": [
               "Local Bands",
@@ -1857,7 +1851,7 @@
             "name": "Tuffie, Virga, berzica, and 12th House Sun",
             "dateTime": "2026-12-05T00:00:00",
             "venue": "7th St Entry",
-            "description": "Local Show.",
+            "description": "Local Show featuring Tuffie, Virga, berzica, and 12th House Sun.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-tuffie-virga-berzica/",
             "tags": [
               "concert",
@@ -1868,7 +1862,7 @@
             "name": "Flip Phone Superstar 2026",
             "dateTime": "2026-12-05T00:00:00",
             "venue": "Fine Line",
-            "description": "Search For Twin Cities' Next Drag Superstar featuring judges Hunky Dory (2025 Winner), Jujubee (RuPaul's Drag Race), and King Molasses (King of Drag S1 Winner). Local Show.",
+            "description": "Search For Twin Cities' Next Drag Superstar, featuring judges Hunky Dory (2025 Winner), Jujubee (RuPaul's Drag Race), and King Molasses (King of Drag S1 Winner). Local Show.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-flip-phone-superstar/",
             "tags": [
               "Music",
@@ -1881,13 +1875,14 @@
             "name": "The 4th Annual Magical Holiday Gala",
             "dateTime": "2026-12-06T00:00:00",
             "venue": "Turf Club",
-            "description": "Featuring Noah Sonie, David Jambor, Mike Davis, Annmarie Thomas, Morgan May and more! Local Show.",
+            "description": "Featuring Noah Sonie, David Jambor, Mike Davis, Annmarie Thomas, Morgan May, and more! Local Show.",
             "sourceUrl": "https://first-avenue.com/event/2026-12-magical-holiday-gala/",
             "tags": [
               "Local Bands",
               "Music",
               "holiday",
-              "local"
+              "local",
+              "variety"
             ]
           }
         ]
@@ -1895,11 +1890,6 @@
     },
     "The Current Events": {
       "runs": [
-        {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 10,
-          "status": "ok"
-        },
         {
           "at": "2026-12-05T12:02:15Z",
           "count": 1,
@@ -1964,24 +1954,52 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 2,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 10,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
+          {
+            "name": "The Gig List for December 18: The Honeydogs; Courtney Yasmineh; Southside Aces",
+            "dateTime": "2026-12-18T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring The Honeydogs, Courtney Yasmineh, and Southside Aces.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261218-the-gig-list-the-honeydogs",
+            "imageUrl": "https://img.apmcdn.org/56c31fd40b483677fae643c1ef01beaee1ba6fd4/uncropped/3180f2-lutsong-festival-2025-the-honeydogs-08-600.jpg",
+            "tags": [
+              "local",
+              "music"
+            ]
+          },
           {
             "name": "The Current presents The Honeydogs with special guest Scott Allen & The List",
             "dateTime": "2026-12-18T19:00:00",
             "venue": "Parkway Theater",
             "address": "4814 Chicago Avenue S., Minneapolis 55417",
             "description": "The Current presents The Honeydogs with special guest Scott Allen & The List at Parkway Theater.",
-            "sourceUrl": "https://thecurrent.org/events/20261218-the-honeydogs-parkway-theater-minneapolis",
+            "sourceUrl": "https://www.thecurrent.org/events/20261218-the-honeydogs-parkway-theater-minneapolis",
             "imageUrl": "https://img.apmcdn.org/6575cfe5ff2eb97f7c579e1250f6e1eea28ee03e/uncropped/78efc6-20261201-the-honeydogs-2026-promo-photo-600.jpg",
             "tags": [
               "concert",
-              "indie",
-              "local music"
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 19: Gully Boys; The Belfast Cowboys; The Big Wu",
+            "dateTime": "2026-12-19T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring Gully Boys, The Belfast Cowboys, and The Big Wu.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261219-the-gig-list-gully-boys",
+            "imageUrl": "https://img.apmcdn.org/3cf052b7622a070b08b8ac3b7258942fcbf664fd/uncropped/87690a-20260625-gully-boys-grand-old-day-photo-credit-bump-opera-01-600.jpg",
+            "tags": [
+              "local",
+              "music"
             ]
           },
           {
@@ -1990,14 +2008,85 @@
             "venue": "7th Street Entry",
             "address": "701 1st Ave N, Minneapolis, MN 55403",
             "description": "The Current presents Gully Boys at 7th Street Entry.",
-            "sourceUrl": "https://thecurrent.org/events/20261219-gully-boys-4th-curtis-7th-street-entry-minneapolis",
+            "sourceUrl": "https://www.thecurrent.org/events/20261219-gully-boys-4th-curtis-7th-street-entry-minneapolis",
             "imageUrl": "https://img.apmcdn.org/b75f3f1babb06c3e600bc273f348955f21889d1f/uncropped/3efebd-20261009-gully-boys-2026-tour-admat-600.jpg",
             "tags": [
               "Local Bands",
               "Music",
               "concert",
-              "indie",
-              "local music"
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 20: Trailer Trash; Mack OC; Blue Ox Trio",
+            "dateTime": "2026-12-20T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring Trailer Trash, Mack OC, and Blue Ox Trio.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261220-the-gig-list-trailer-trash",
+            "imageUrl": "https://img.apmcdn.org/db62c3bd4fc1abe90690d0b16e1f1e39e49008b1/uncropped/4f6b70-20250521-slim-dunlap-tribute-212-600.jpg",
+            "tags": [
+              "local",
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 21: Roe Family Singers; L.A. Buckner; Mother Banjo",
+            "dateTime": "2026-12-21T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring Roe Family Singers, L.A. Buckner, and Mother Banjo.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261221-the-gig-list-roe-family-singers",
+            "imageUrl": "https://img.apmcdn.org/7ef4c5fa72e50ad3aacb88094f70ad1f8bd1c38c/uncropped/b5fd3b-20240119-roe-family-singers-publicity-photo-bw-600.jpg",
+            "tags": [
+              "local",
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 22: KG4; The Bad Plus; JoJo Green",
+            "dateTime": "2026-12-22T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring KG4, The Bad Plus, and JoJo Green.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261222-the-gig-list-kg4",
+            "imageUrl": "https://img.apmcdn.org/4e2d8fccabb2f6bba8996c42e34d9f61106622ac/normal/c9529e-20230710-rock-lottery-first-avenue-laura-buhman-24-600.jpg",
+            "tags": [
+              "local",
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 23: Mike Munson; Debbie Briggs; The Bad Plus",
+            "dateTime": "2026-12-23T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring Mike Munson, Debbie Briggs, and The Bad Plus.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261223-the-gig-list-mike-munson",
+            "imageUrl": "https://img.apmcdn.org/a76815752532533f6080fcd445447c756a90912e/uncropped/09e07a-20250218-mike-munson-trio-big-turn-music-fest-photo-credit-laura-buhman-03-600.jpg",
+            "tags": [
+              "local",
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 25: The Bad Plus",
+            "dateTime": "2026-12-25T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring The Bad Plus.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261225-the-gig-list-the-bad-plus",
+            "imageUrl": "https://img.apmcdn.org/9eacc712a3c6eb24aac0f7e82f7bbff7a926bd33/normal/f2fe29-20261030-the-bad-plus-2026-farewell-tour-photo-600.jpg",
+            "tags": [
+              "local",
+              "music"
+            ]
+          },
+          {
+            "name": "The Gig List for December 26: Soul Asylum; Nur-D; Shrimpnose",
+            "dateTime": "2026-12-26T12:00:00",
+            "venue": "The Current",
+            "description": "A roundup of upcoming local music events featuring Soul Asylum, Nur-D, and Shrimpnose.",
+            "sourceUrl": "https://www.thecurrent.org/events/20261226-the-gig-list-soul-asylum",
+            "imageUrl": "https://img.apmcdn.org/82d675953696728f489da775d464d5a6050a1133/uncropped/abcded-tcup-ice-out-show-first-avenue-2026-laura-buhman-07-600.jpg",
+            "tags": [
+              "local",
+              "music"
             ]
           }
         ]
@@ -2005,11 +2094,6 @@
     },
     "Minneapolis.org Events": {
       "runs": [
-        {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 19,
-          "status": "ok"
-        },
         {
           "at": "2026-12-05T12:02:15Z",
           "count": 22,
@@ -2074,48 +2158,17 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 21,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 18,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
-          {
-            "name": "Holidays On Nicollet",
-            "dateTime": "2026-12-01T00:00:00",
-            "venue": "Nicollet Mall",
-            "description": "A local Minneapolis holiday market featuring handcrafted jewelry, intricately designed clothing, delicious food products, and beautifully crafted home decor.",
-            "sourceUrl": "https://www.mplscraftmarket.com/marketfeed/hon1115",
-            "tags": [
-              "Market",
-              "holiday market",
-              "shopping"
-            ]
-          },
-          {
-            "name": "Dayton's Holiday Market",
-            "dateTime": "2026-12-01T00:00:00",
-            "venue": "Dayton's",
-            "description": "A holiday market running through December 24 featuring local vendors and holiday goods.",
-            "sourceUrl": "https://www.instagram.com/daytonsmarkets/?hl=en",
-            "tags": [
-              "Market",
-              "holiday market",
-              "shopping"
-            ]
-          },
-          {
-            "name": "Minneapolis Christkindl Market",
-            "dateTime": "2026-12-05T00:00:00",
-            "venue": "Minneapolis Christkindl Market",
-            "description": "A traditional German-style Christkindl Market held on weekends in December.",
-            "sourceUrl": "https://minneapolischristkindlmarket.com/",
-            "tags": [
-              "Market",
-              "holiday market",
-              "shopping"
-            ]
-          },
           {
             "name": "A Christmas Carol",
             "dateTime": "2026-12-01T00:00:00",
@@ -2132,7 +2185,7 @@
             "name": "How the Grinch Stole Christmas",
             "dateTime": "2026-12-01T00:00:00",
             "venue": "Children's Theatre Company",
-            "description": "The beloved Dr. Seuss holiday classic comes to life at Children's Theatre Company, running through January 3.",
+            "description": "The beloved Dr. Seuss holiday classic on stage at Children's Theatre Company, running through January 3.",
             "sourceUrl": "https://childrenstheatre.org/whats-on/how-the-grinch-stole-christmas-26-27/",
             "tags": [
               "family",
@@ -2152,10 +2205,10 @@
             ]
           },
           {
-            "name": "Black Nativity",
+            "name": "Black Nativity at Penumbra Theatre",
             "dateTime": "2026-12-01T00:00:00",
             "venue": "Penumbra Theatre",
-            "description": "Black Nativity at Penumbra Theatre, running December 1-24.",
+            "description": "Langston Hughes' Black Nativity performed at Penumbra Theatre, running December 1-24.",
             "sourceUrl": "https://penumbracenter.org/event/black-nativity-8/",
             "tags": [
               "holiday show",
@@ -2166,60 +2219,59 @@
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-12T00:00:00",
             "venue": "Hennepin Arts",
-            "description": "The classic Nutcracker Fantasy production running December 12-20.",
+            "description": "The classic Nutcracker production presented by Hennepin Arts, running December 12-20.",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "dance",
-              "family",
-              "holiday show"
+              "holiday show",
+              "theater"
             ]
           },
           {
-            "name": "Winter Warm-Up",
+            "name": "Winter Warm-Up at U.S. Bank Stadium",
             "dateTime": "2026-12-01T17:00:00",
             "venue": "U.S. Bank Stadium",
-            "description": "A recreational program featuring inline skating and indoor running on the stadium's main and upper concourses from 5 to 9 pm on Tuesday and Thursday nights, running December 1 through January 28.",
+            "description": "A recreational program featuring inline skating and indoor running on the stadium's main and upper concourses from 5 to 9 pm on Tuesday and Thursday nights, running through January 28.",
             "sourceUrl": "https://www.usbankstadium.com/events/detail/winter-warm-up-6",
             "tags": [
-              "family",
               "recreation",
-              "skating"
+              "winter"
             ]
           },
           {
             "name": "Minnesota Vikings vs Carolina Panthers",
             "dateTime": "2026-12-06T00:00:00",
             "venue": "U.S. Bank Stadium",
-            "description": "The Minnesota Vikings face the Carolina Panthers at U.S. Bank Stadium.",
+            "description": "The Minnesota Vikings face the Carolina Panthers in a home game at U.S. Bank Stadium.",
             "sourceUrl": "https://www.vikings.com/schedule/",
             "tags": [
+              "NFL",
               "football",
-              "sports",
-              "vikings"
+              "sports"
             ]
           },
           {
             "name": "Minnesota Vikings vs Detroit Lions",
             "dateTime": "2026-12-20T00:00:00",
             "venue": "U.S. Bank Stadium",
-            "description": "The Minnesota Vikings face NFC North rivals the Detroit Lions at U.S. Bank Stadium.",
+            "description": "The Minnesota Vikings face NFC North rivals the Detroit Lions in a home game at U.S. Bank Stadium.",
             "sourceUrl": "https://www.vikings.com/schedule/",
             "tags": [
+              "NFL",
               "football",
-              "sports",
-              "vikings"
+              "sports"
             ]
           },
           {
             "name": "A Charlie Brown Christmas Live at the Symphony",
             "dateTime": "2026-12-08T00:00:00",
             "venue": "Orchestra Hall",
-            "description": "The holiday classic A Charlie Brown Christmas is shown onscreen with a live musical score by the Minnesota Orchestra on December 8 & 9.",
+            "description": "The holiday classic A Charlie Brown Christmas shown onscreen with a live musical score by the Minnesota Orchestra, December 8 & 9.",
             "sourceUrl": "https://www.minnesotaorchestra.org/tickets/calendar/holiday/a-charlie-brown-christmas-live-at-the-symphony",
             "tags": [
               "Music",
               "Theater",
-              "family",
+              "film",
               "holiday show",
               "music"
             ]
@@ -2228,12 +2280,12 @@
             "name": "Home Alone in Concert with the Minnesota Orchestra",
             "dateTime": "2026-12-11T00:00:00",
             "venue": "Orchestra Hall",
-            "description": "The holiday film Home Alone is shown onscreen with a live musical score by the Minnesota Orchestra, running December 11-13.",
+            "description": "The holiday film Home Alone screened with a live musical score by the Minnesota Orchestra, December 11-13.",
             "sourceUrl": "https://www.minnesotaorchestra.org/tickets/calendar/movies-music/home-alone-in-concert-with-the-minnesota-orchestra",
             "tags": [
               "Music",
               "Theater",
-              "family",
+              "film",
               "holiday show",
               "music"
             ]
@@ -2254,13 +2306,13 @@
             "name": "Fulton Minni Dazzle",
             "dateTime": "2026-12-11T00:00:00",
             "venue": "Fulton Beer",
-            "description": "The fifth annual Minni Dazzle holiday celebration featuring a local makers market, craft beer, and live music in a family-friendly holiday atmosphere, running December 11-13.",
+            "description": "The fifth annual Minni Dazzle holiday celebration featuring a local makers market, craft beer, and live music in a family-friendly holiday atmosphere, December 11-13.",
             "sourceUrl": "https://www.fultonbeer.com/",
             "tags": [
               "Market",
-              "family",
               "holiday",
-              "shopping"
+              "market",
+              "music"
             ]
           },
           {
@@ -2270,19 +2322,21 @@
             "description": "The Minnesota Frost's 2026-27 PWHL home opener against the Seattle Torrent at 1pm at Grand Casino Arena in St. Paul.",
             "sourceUrl": "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/september/27/minnesota-frost-announce-home-opener-december-13-at-grand-casino-arena",
             "tags": [
+              "PWHL",
               "Sports",
               "hockey",
               "sports"
             ]
           },
           {
-            "name": "Winter Solstice Celebration",
+            "name": "Winter Solstice Celebration at ASI",
             "dateTime": "2026-12-18T00:00:00",
             "venue": "American Swedish Institute",
-            "description": "ASI celebrates the shortest day and longest night of the year with fun, festivity, and performance, honoring the Scandinavian 'Jul' or Yule season.",
+            "description": "Mark the shortest day and longest night of the year at ASI with a celebration featuring fun, festivity, and performance rooted in Scandinavian Jul/Yule traditions.",
             "sourceUrl": "https://asimn.org/experience/festivals/winter-solstice/",
             "tags": [
               "cultural",
+              "festival",
               "holiday"
             ],
             "imageUrl": "https://asimn.org/wp-content/uploads/2021/06/Solstice_reindeerfamily_JDahlin-scaled.jpg"
@@ -2304,10 +2358,11 @@
             "name": "Minneapolis Vintage Market",
             "dateTime": "2026-12-20T00:00:00",
             "venue": "Machine Shop",
-            "description": "Minnesota's best vintage clothing, accessories, and home goods vendors at Machine Shop, plus Misfit Coffee and a bar for beverage purchases.",
+            "description": "Minnesota's best vintage clothing, accessories, and home goods vendors at the Minneapolis Vintage Market, plus Misfit Coffee and a bar at Machine Shop.",
             "sourceUrl": "https://www.mplsvintagemarket.com/eventsfeed/machineshopdec20",
             "tags": [
               "Market",
+              "market",
               "shopping",
               "vintage"
             ],
@@ -2322,15 +2377,17 @@
             "tags": [
               "Music",
               "Sports",
+              "classical",
               "concert",
-              "holiday"
+              "holiday",
+              "rock"
             ]
           },
           {
-            "name": "Paris Couture",
+            "name": "Paris Couture at Mia",
             "dateTime": "2026-12-01T00:00:00",
-            "venue": "Minneapolis Institute of Art (Mia)",
-            "description": "An exhibition bringing more than 80 haute couture masterpieces from the Palais Galliera, spanning the late 19th century to today, featuring icons such as Dior, Balenciaga, Schiaparelli, and Grès. Runs through January 17, 2027.",
+            "venue": "Minneapolis Institute of Art",
+            "description": "Step into Parisian luxury with more than 80 haute couture masterpieces from the Palais Galliera, spanning the late 19th century to today, featuring icons such as Dior, Balenciaga, Schiaparelli, and Grès. Runs through January 17, 2027.",
             "sourceUrl": "https://new.artsmia.org/exhibition/paris-couture",
             "tags": [
               "Art",
@@ -2345,11 +2402,6 @@
     },
     "331 Club": {
       "runs": [
-        {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 64,
-          "status": "ok"
-        },
         {
           "at": "2026-12-05T12:02:15Z",
           "count": 61,
@@ -2414,304 +2466,327 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 72,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 69,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
           {
-            "name": "Cross Pollination: Boudin Blanc, Strange Fontana",
-            "dateTime": "2026-12-17T21:30:00",
+            "name": "Le Cirque Rouge",
+            "dateTime": "2026-12-18T22:00:00",
             "venue": "331 Club",
-            "description": "Cross Pollination is a monthly series of songwriters from different genres, on the third Thursday of every month.",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring",
-              "songwriters"
+              "music"
             ]
-          },
-          {
-            "name": "Le Cirque Rouge",
-            "dateTime": "2026-12-18T22:00:00",
-            "venue": "331 Club",
-            "sourceUrl": "https://331club.com/",
-            "tags": [
-              "Local Bands",
-              "Music",
-              "live music"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
           },
           {
             "name": "Movie and Music Trivia",
             "dateTime": "2026-12-18T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Free",
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+            ]
           },
           {
-            "name": "grim lot, stay at home astronaut, short timer",
+            "name": "Grim Lot, Stay at Home Astronaut, Short Timer",
             "dateTime": "2026-12-19T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "live music",
+              "music"
+            ]
           },
           {
             "name": "Drinkin' Spelling Bee",
             "dateTime": "2026-12-19T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+            ]
           },
           {
-            "name": "eleven degenerates",
+            "name": "Eleven Degenerates",
             "dateTime": "2026-12-20T22:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "live music",
+              "music"
+            ]
           },
           {
             "name": "Switchyard, Rachel Kurtz, Said Kelley",
             "dateTime": "2026-12-20T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "live music",
+              "music"
+            ]
           },
           {
             "name": "Robert Wilkinson",
             "dateTime": "2026-12-20T15:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "live music",
+              "music"
+            ]
           },
           {
             "name": "Roe Family Singers",
             "dateTime": "2026-12-21T20:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
+            "description": "Roe Family Singers Every Monday!",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2024/07/IMG_3678.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "music",
+              "weekly"
+            ]
           },
           {
             "name": "Womenfolk Presents: Mother Banjo Holiday Party",
             "dateTime": "2026-12-21T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2022/09/E1CAE91E-37E7-4D47-B3CA-8CA620F6B237.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "holiday",
-              "live music"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "live music",
+              "music"
+            ]
           },
           {
-            "name": "December Conspiracy Series: JoJo Green, Leslie Vincent",
+            "name": "December Conspiracy Series featuring JoJo Green and Leslie Vincent",
             "dateTime": "2026-12-22T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "music"
+            ]
           },
           {
-            "name": "Worker's Playtime: Jake Manders",
+            "name": "Worker's Playtime with Jake Manders",
             "dateTime": "2026-12-22T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "music"
+            ]
           },
           {
             "name": "Debbie Briggs Vintage Jazz",
             "dateTime": "2026-12-23T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Market",
               "Music",
               "jazz",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
-            "name": "Harold's House Party on KFAI: mike munson",
+            "name": "Harold's House Party on KFAI with Mike Munson",
             "dateTime": "2026-12-23T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
-            ],
-            "imageUrl": "https://331club.com/wp-content/themes/331club/images/logo.png"
+              "music",
+              "radio"
+            ]
           },
           {
             "name": "Doug Otto & The Getaways",
             "dateTime": "2026-12-26T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "The Real Chuck NORAD",
             "dateTime": "2026-12-27T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Jeff Ray & Kent Militzer",
             "dateTime": "2026-12-27T15:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Roe Family Singers",
             "dateTime": "2026-12-28T20:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2024/07/IMG_3678.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "weekly"
             ]
           },
           {
             "name": "HonkyTonk Ranch",
             "dateTime": "2026-12-28T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
-            "name": "December Conspiracy Series: JoJo Green, The Changeups",
+            "name": "December Conspiracy Series featuring JoJo Green and The Changeups",
             "dateTime": "2026-12-29T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
-            "name": "Worker's Playtime: Adam Kiesling",
+            "name": "Worker's Playtime with Adam Kiesling",
             "dateTime": "2026-12-29T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
             "name": "Lenz and Frenz",
             "dateTime": "2026-12-30T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
+            "description": "Certain members of Pert Near Sandstone, Farmhouse Band, San Souci Quartet, Row of Ducks",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2018/02/27459473_10154438965942706_3546471874199840314_n.jpg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "monthly",
+              "music"
             ]
           },
           {
-            "name": "Harold's House Party on KFAI: Mumblin' Drew's Old Fangled Orchestrators",
+            "name": "Harold's House Party on KFAI with Mumblin' Drew's Old Fangled Orchestrators",
             "dateTime": "2026-12-30T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "radio"
             ]
           },
           {
             "name": "The Crimson Boys, Jawkneevee, Lazy Scorsese",
             "dateTime": "2026-12-31T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
+              "music",
               "new year's eve"
             ]
           },
@@ -2719,23 +2794,25 @@
             "name": "Piss With Style",
             "dateTime": "2027-01-01T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Movie and Music Trivia",
             "dateTime": "2027-01-01T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Free",
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
@@ -2743,22 +2820,24 @@
             "name": "Chongo Murdertrout, Ryan Traster, Danny Morrison",
             "dateTime": "2027-01-02T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Drinkin' Spelling Bee",
             "dateTime": "2027-01-02T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
@@ -2766,127 +2845,146 @@
             "name": "Brass Messengers",
             "dateTime": "2027-01-03T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Corpse Reviver",
             "dateTime": "2027-01-03T15:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Roe Family Singers",
             "dateTime": "2027-01-04T20:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2024/07/IMG_3678.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "weekly"
             ]
           },
           {
             "name": "Soul Trouvère",
             "dateTime": "2027-01-04T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
-            "name": "January Conspiracy Series: Red Eye Ruby",
+            "name": "January Conspiracy Series featuring Red Eye Ruby",
             "dateTime": "2027-01-05T21:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
-            "name": "Worker's Playtime",
+            "name": "Worker's Playtime with Steve Brantseg",
             "dateTime": "2027-01-05T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
             "name": "Bosso Poetry Company",
             "dateTime": "2027-01-06T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
+              "music",
               "poetry"
             ]
           },
           {
-            "name": "Harold's House Party on KFAI: Luke Callen",
+            "name": "Harold's House Party on KFAI with Luke Callen",
             "dateTime": "2027-01-06T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "radio"
             ]
           },
           {
-            "name": "NORTHEAST INVITATIONAL",
+            "name": "Northeast Invitational",
             "dateTime": "2027-01-07T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "The Cameras",
             "dateTime": "2027-01-08T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Movie and Music Trivia",
             "dateTime": "2027-01-08T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Free",
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
@@ -2894,150 +2992,172 @@
             "name": "Mike Gunther & the Total Crapshoot",
             "dateTime": "2027-01-09T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Drinkin' Spelling Bee",
             "dateTime": "2027-01-09T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
           {
-            "name": "Emmy Woods and friends",
+            "name": "Emmy Woods and Friends",
             "dateTime": "2027-01-10T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Dr. Sketchy's Anti-Art School",
             "dateTime": "2027-01-10T14:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
+            "description": "Every Second Sunday of the Month, 2-4pm",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2017/08/21175842_10211487756323824_1438538341_n.jpg",
             "tags": [
               "Local Bands",
               "Music",
               "art",
-              "recurring"
+              "monthly"
             ]
           },
           {
             "name": "Roe Family Singers",
             "dateTime": "2027-01-11T20:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2024/07/IMG_3678.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "weekly"
             ]
           },
           {
             "name": "The Get-Up Mondays",
             "dateTime": "2027-01-11T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
-            "name": "January Conspiracy Series: Red Eye Ruby",
+            "name": "January Conspiracy Series featuring Red Eye Ruby",
             "dateTime": "2027-01-12T21:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
-            "name": "Worker's Playtime",
+            "name": "Worker's Playtime: Mikkel's Birthday Show",
             "dateTime": "2027-01-12T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
             "name": "Tin Can Telephone",
             "dateTime": "2027-01-13T21:30:00",
             "venue": "331 Club",
-            "sourceUrl": "https://331club.com/",
-            "tags": [
-              "Local Bands",
-              "Music",
-              "live music"
-            ]
-          },
-          {
-            "name": "Harold's House Party on KFAI: Tom Pevear",
-            "dateTime": "2027-01-13T19:00:00",
-            "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
+            ]
+          },
+          {
+            "name": "Harold's House Party on KFAI with Tom Pevear",
+            "dateTime": "2027-01-13T19:00:00",
+            "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
+            "sourceUrl": "https://331club.com/",
+            "tags": [
+              "Local Bands",
+              "Music",
+              "live music",
+              "music",
+              "radio"
             ]
           },
           {
             "name": "The Daily Norm",
             "dateTime": "2027-01-14T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Summers Conglomerate, Yuasa Exide, Do Not Crush",
             "dateTime": "2027-01-15T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Movie and Music Trivia",
             "dateTime": "2027-01-15T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Free",
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
@@ -3045,187 +3165,212 @@
             "name": "The Del-Viles, Robyn Jamner, Gill Weather",
             "dateTime": "2027-01-16T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Drinkin' Spelling Bee",
             "dateTime": "2027-01-16T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
           {
-            "name": "eleven degenerates",
+            "name": "Eleven Degenerates",
             "dateTime": "2027-01-17T22:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Switchyard",
             "dateTime": "2027-01-17T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Robert Wilkinson",
             "dateTime": "2027-01-17T15:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Roe Family Singers",
             "dateTime": "2027-01-18T20:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2024/07/IMG_3678.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "weekly"
             ]
           },
           {
-            "name": "Womenfolk Presents",
+            "name": "Womenfolk Presents: Andrea Lynn",
             "dateTime": "2027-01-18T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2022/09/E1CAE91E-37E7-4D47-B3CA-8CA620F6B237.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
-            "name": "January Conspiracy Series: Red Eye Ruby",
+            "name": "January Conspiracy Series featuring Red Eye Ruby",
             "dateTime": "2027-01-19T21:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
-            "name": "Worker's Playtime",
+            "name": "Worker's Playtime with Jeff Ray",
             "dateTime": "2027-01-19T18:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music"
             ]
           },
           {
             "name": "The Matt Arthur Contraption",
             "dateTime": "2027-01-20T21:30:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
-            "name": "Harold's House Party on KFAI: Tony Cuchetti",
+            "name": "Harold's House Party on KFAI with Tony Cuchetti",
             "dateTime": "2027-01-20T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
+              "music",
+              "radio"
             ]
           },
           {
-            "name": "Cross Pollination: Knife Emoj",
+            "name": "Cross Pollination featuring Knife Emoj",
             "dateTime": "2027-01-21T21:30:00",
             "venue": "331 Club",
-            "description": "Cross Pollination is a monthly series of songwriters from different genres, on the third Thursday of every month.",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
+            "description": "A monthly series of songwriters from different genres, sort of like the Large Hadron Collider of genre mixers.",
             "sourceUrl": "https://331club.com/",
+            "imageUrl": "https://331club.com/wp-content/uploads/2018/03/8CDEF39E-B540-4B69-990A-BBB69BA4F845.jpeg",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring",
-              "songwriters"
+              "monthly",
+              "music"
             ]
           },
           {
             "name": "LETTTERS, Deletist, The Mizar 5",
             "dateTime": "2027-01-22T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Movie and Music Trivia",
             "dateTime": "2027-01-22T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Free",
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
           {
-            "name": "ditch pigeon",
+            "name": "Ditch Pigeon",
             "dateTime": "2027-01-23T22:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "Drinkin' Spelling Bee",
             "dateTime": "2027-01-23T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "recurring",
               "trivia"
             ]
           },
@@ -3233,45 +3378,26 @@
             "name": "The Real Chuck NORAD",
             "dateTime": "2027-01-24T19:00:00",
             "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
-              "live music"
+              "live music",
+              "music"
             ]
           },
           {
             "name": "RBA",
             "dateTime": "2027-01-24T15:00:00",
             "venue": "331 Club",
-            "sourceUrl": "https://331club.com/",
-            "tags": [
-              "Local Bands",
-              "Music",
-              "live music"
-            ]
-          },
-          {
-            "name": "Roe Family Singers",
-            "dateTime": "2027-01-25T20:00:00",
-            "venue": "331 Club",
+            "address": "331 13th Ave NE, Minneapolis, MN 55413",
             "sourceUrl": "https://331club.com/",
             "tags": [
               "Local Bands",
               "Music",
               "live music",
-              "recurring"
-            ]
-          },
-          {
-            "name": "HonkyTonk Ranch",
-            "dateTime": "2027-01-25T18:00:00",
-            "venue": "331 Club",
-            "sourceUrl": "https://331club.com/",
-            "tags": [
-              "Local Bands",
-              "Music",
-              "live music"
+              "music"
             ]
           }
         ]
@@ -3279,11 +3405,6 @@
     },
     "Nobool Presents": {
       "runs": [
-        {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 36,
-          "status": "ok"
-        },
         {
           "at": "2026-12-05T12:02:15Z",
           "count": 35,
@@ -3348,43 +3469,23 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 35,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 35,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
-          {
-            "name": "Dirty P's Thirsty 3rd Thursdays Club",
-            "dateTime": "2026-12-17T17:00:00",
-            "venue": "The Zen Arcade",
-            "description": "Monthly club night at The Zen Arcade.",
-            "sourceUrl": "https://noboolpresents.com/shows/dirty-p-s-thirsty-3rd-thursdays-club-december-17-2026-652587/",
-            "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/652/587/compressed/2026-2-Zen-DirtyP-2160x1080-Eventbrite-Website-Twitter.jpg?1782252603",
-            "tags": [
-              "club night",
-              "music"
-            ]
-          },
-          {
-            "name": "Cornbread & Friends - Holiday Blues Show",
-            "dateTime": "2026-12-18T18:30:00",
-            "venue": "The Hook and Ladder Theater",
-            "description": "Holiday blues show featuring Cornbread & Friends.",
-            "sourceUrl": "https://noboolpresents.com/shows/cornbread-friends-holiday-blues-show-december-17-2026-777777/",
-            "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/777/777/compressed/Untitled_design-103.jpg?1791571861",
-            "tags": [
-              "blues",
-              "holiday",
-              "music"
-            ]
-          },
           {
             "name": "Yuletide Sweater Ball",
             "dateTime": "2026-12-19T19:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "Yuletide Sweater Ball with The Pistol Whippin' Party Penguins, Brotherhood of Birds, Clay Fulton and the Lost Forty, Potluck Quartet.",
-            "sourceUrl": "https://noboolpresents.com/shows/yuletide-sweater-ball-december-18-2026-796167/",
+            "description": "with The Pistol Whippin' Party Penguins, Brotherhood of Birds, Clay Fulton and the Lost Forty, Potluck Quartet",
+            "sourceUrl": "https://www.noboolpresents.com/shows/yuletide-sweater-ball-december-18-2026-796167/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/796/167/compressed/261218-Theater-Yuletide20-2160x1080-Ticket-Header-TV.jpg?1794515254",
             "tags": [
               "concert",
@@ -3396,14 +3497,12 @@
             "name": "Hipshaker MPLS | Heavy Funk & Rare Soul Dance Party",
             "dateTime": "2026-12-19T20:00:00",
             "venue": "The Zen Arcade",
-            "description": "Heavy funk and rare soul dance party in Minneapolis.",
-            "sourceUrl": "https://noboolpresents.com/shows/hipshaker-mpls-heavy-funk-rare-soul-dance-party-december-18-2026-685475/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/hipshaker-mpls-heavy-funk-rare-soul-dance-party-december-18-2026-685475/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/685/475/compressed/Untitled_Design-146.jpg?1794872526",
             "tags": [
               "Theater",
               "dance party",
               "funk",
-              "music",
               "soul"
             ]
           },
@@ -3411,8 +3510,7 @@
             "name": "Ryan Picone Trio - Brunch",
             "dateTime": "2026-12-19T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by the Ryan Picone Trio.",
-            "sourceUrl": "https://noboolpresents.com/shows/ryan-picone-trio-brunch-december-19-2026-812637/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/ryan-picone-trio-brunch-december-19-2026-812637/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/637/compressed/Ryan_Picone.jpg.jpg?1796313540",
             "tags": [
               "brunch",
@@ -3423,8 +3521,7 @@
             "name": "Dang Ol Triole - Dinner",
             "dateTime": "2026-12-19T18:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Dinner performance by Dang Ol Triole.",
-            "sourceUrl": "https://noboolpresents.com/shows/dang-ol-triole-dinner-december-19-2026-812641/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/dang-ol-triole-dinner-december-19-2026-812641/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/641/compressed/Dang_Ol_Triole.jpg.jpg?1796313811",
             "tags": [
               "dinner",
@@ -3435,8 +3532,7 @@
             "name": "The Belfast Cowboys \"Santa Watch at The Hook\"",
             "dateTime": "2026-12-20T19:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "The Belfast Cowboys perform their Santa Watch show.",
-            "sourceUrl": "https://noboolpresents.com/shows/the-belfast-cowboys-santa-watch-at-the-hook-december-19-2026-742746/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/the-belfast-cowboys-santa-watch-at-the-hook-december-19-2026-742746/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/742/746/compressed/261219-Theater-BelfastCowboys-2160x1080-Belfast-Header.jpg?1793300888",
             "tags": [
               "concert",
@@ -3448,21 +3544,18 @@
             "name": "Indigo Room: The HoliGAY Edition",
             "dateTime": "2026-12-20T21:30:00",
             "venue": "The Zen Arcade",
-            "description": "Indigo Room holiday edition event.",
-            "sourceUrl": "https://noboolpresents.com/shows/indigo-room-the-holigay-edition-december-19-2026-800307/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/indigo-room-the-holigay-edition-december-19-2026-800307/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/800/307/compressed/Indigo_Room_DEC_Flyer__%282160_x_1080_px%29.jpg?1794584491",
             "tags": [
               "dance party",
-              "holiday",
-              "music"
+              "holiday"
             ]
           },
           {
             "name": "Mary Cutrufellow - Brunch",
             "dateTime": "2026-12-20T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Mary Cutrufellow.",
-            "sourceUrl": "https://noboolpresents.com/shows/mary-cutrufellow-brunch-december-20-2026-812642/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/mary-cutrufellow-brunch-december-20-2026-812642/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/642/compressed/Screen_Shot_2026-12-03_at_10.07.59_AM.jpg?1796314098",
             "tags": [
               "brunch",
@@ -3473,11 +3566,10 @@
             "name": "Light 'em Up The Bong Show",
             "dateTime": "2026-12-21T19:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "The Bong Show at The Hook and Ladder Theater.",
-            "sourceUrl": "https://noboolpresents.com/shows/light-em-up-the-bong-show-december-20-2026-657485/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/light-em-up-the-bong-show-december-20-2026-657485/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/657/485/compressed/261220-Hook-TheBongShow-1920x1080-FBEventCover.jpg?1791941581",
             "tags": [
-              "comedy",
+              "concert",
               "music"
             ]
           },
@@ -3485,8 +3577,7 @@
             "name": "Space Between JAM",
             "dateTime": "2026-12-23T19:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "Space Between JAM at The Hook and Ladder Theater.",
-            "sourceUrl": "https://noboolpresents.com/shows/space-between-jam-december-22-2026-742269/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/space-between-jam-december-22-2026-742269/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/742/269/compressed/ADB7BD93-2BE2-449B-8247-F9BCB5889996.jpg?1790041567",
             "tags": [
               "jam session",
@@ -3497,8 +3588,7 @@
             "name": "New Primitives - Brunch",
             "dateTime": "2026-12-24T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by New Primitives.",
-            "sourceUrl": "https://noboolpresents.com/shows/new-primitives-brunch-december-24-2026-812644/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/new-primitives-brunch-december-24-2026-812644/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/644/compressed/New_Primitives.jpg.jpg?1796314302",
             "tags": [
               "brunch",
@@ -3509,8 +3599,7 @@
             "name": "Jeff Ray & The Stakes - Brunch",
             "dateTime": "2026-12-26T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Jeff Ray & The Stakes.",
-            "sourceUrl": "https://noboolpresents.com/shows/jeff-ray-the-stakes-brunch-december-26-2026-812646/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/jeff-ray-the-stakes-brunch-december-26-2026-812646/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/646/compressed/JeffRay.jpg.jpg?1796314501",
             "tags": [
               "brunch",
@@ -3521,8 +3610,7 @@
             "name": "Dan Isreal & Friends - Dinner",
             "dateTime": "2026-12-26T18:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Dinner performance by Dan Isreal & Friends.",
-            "sourceUrl": "https://noboolpresents.com/shows/dan-isreal-friends-dinner-december-26-2026-812649/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/dan-isreal-friends-dinner-december-26-2026-812649/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/649/compressed/dan-isreal.jpg.jpg?1796314665",
             "tags": [
               "dinner",
@@ -3533,8 +3621,8 @@
             "name": "Nur-Ds New Year's Eve Eve Eve Eve",
             "dateTime": "2026-12-27T18:30:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "Nur-Ds New Year's Eve Eve Eve Eve with Solana & The Sunrise, Juice Lord, DJ Hayes.",
-            "sourceUrl": "https://noboolpresents.com/shows/nur-ds-new-year-s-eve-eve-eve-eve-december-26-2026-711895/",
+            "description": "with Solana & The Sunrise, Juice Lord, DJ Hayes",
+            "sourceUrl": "https://www.noboolpresents.com/shows/nur-ds-new-year-s-eve-eve-eve-eve-december-26-2026-711895/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/711/895/compressed/Untitled_Design-140.jpg?1794585187",
             "tags": [
               "DJ/Electronic",
@@ -3547,8 +3635,7 @@
             "name": "Roe Family Singers - Brunch",
             "dateTime": "2026-12-27T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Roe Family Singers.",
-            "sourceUrl": "https://noboolpresents.com/shows/roe-family-singers-brunch-december-27-2026-812651/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/roe-family-singers-brunch-december-27-2026-812651/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/651/compressed/Roe_Family_Singers.jpg.jpg?1796314827",
             "tags": [
               "brunch",
@@ -3559,8 +3646,8 @@
             "name": "Mark Joseph & The American Soul - Annual 'Tea For The Tillerman' Concert",
             "dateTime": "2026-12-28T18:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "Annual 'Tea For The Tillerman' Concert with Dean Magraw, Ryan David Young, The Tillerman Choir.",
-            "sourceUrl": "https://noboolpresents.com/shows/mark-joseph-the-american-soul-annual-tea-for-the-tillerman-concert-december-27-2026-751054/",
+            "description": "with Dean Magraw, Ryan David Young, The Tillerman Choir",
+            "sourceUrl": "https://www.noboolpresents.com/shows/mark-joseph-the-american-soul-annual-tea-for-the-tillerman-concert-december-27-2026-751054/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/751/054/compressed/261227-Hook-MJ-TeaTillerman-2160x1080-Eventbrite.jpg?1790703377",
             "tags": [
               "concert",
@@ -3571,8 +3658,7 @@
             "name": "Jason and The Q - New Year's Day Brunch",
             "dateTime": "2026-12-31T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "New Year's Day brunch performance by Jason and The Q.",
-            "sourceUrl": "https://noboolpresents.com/shows/jason-and-the-q-new-year-s-day-brunch-december-31-2026-812653/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/jason-and-the-q-new-year-s-day-brunch-december-31-2026-812653/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/812/653/compressed/image_%281%29.png.jpg?1796315032",
             "tags": [
               "brunch",
@@ -3584,26 +3670,23 @@
             "name": "New Year's Eve with Joe Dunn & Demitrious Rallis",
             "dateTime": "2026-12-31T18:00:00",
             "venue": "Hell's Kitchen",
-            "description": "New Year's Eve dinner performance with Joe Dunn & Demitrious Rallis.",
-            "sourceUrl": "https://noboolpresents.com/shows/new-year-s-eve-with-joe-dunn-demitrious-rallis-december-31-2026-820299/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/new-year-s-eve-with-joe-dunn-demitrious-rallis-december-31-2026-820299/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/299/compressed/unnamed_%281%29.png.jpg?1797464055",
             "tags": [
-              "dinner",
+              "concert",
               "music",
               "new year"
             ]
           },
           {
             "name": "Y2GAY: an exclusively sapphic NYE party",
-            "dateTime": "2026-12-31T20:30:00",
+            "dateTime": "2027-01-01T20:30:00",
             "venue": "The Hook & Ladder Event Center",
-            "description": "Y2GAY: an exclusively sapphic NYE party with Sashabangzz, COCO MINGO, ARIVANDADDY.",
-            "sourceUrl": "https://noboolpresents.com/shows/y2gay-an-exclusively-sapphic-nye-party-december-31-2026-711898/",
+            "description": "with Sashabangzz, COCO MINGO, ARIVANDADDY",
+            "sourceUrl": "https://www.noboolpresents.com/shows/y2gay-an-exclusively-sapphic-nye-party-december-31-2026-711898/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/711/898/compressed/Y2GAY_WEBSITE.jpg?1796669429",
             "tags": [
               "dance party",
-              "lgbtq",
-              "music",
               "new year"
             ]
           },
@@ -3611,8 +3694,7 @@
             "name": "Jason & The Q - New Year's Day Brunch",
             "dateTime": "2027-01-01T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "New Year's Day brunch performance by Jason & The Q.",
-            "sourceUrl": "https://noboolpresents.com/shows/jason-the-q-new-year-s-day-brunch-january-01-2027-820298/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/jason-the-q-new-year-s-day-brunch-january-01-2027-820298/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/298/compressed/image_%281%29.png-2.jpg?1797463873",
             "tags": [
               "brunch",
@@ -3624,8 +3706,7 @@
             "name": "Nikki & The Ruemates - Brunch",
             "dateTime": "2027-01-02T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Nikki & The Ruemates.",
-            "sourceUrl": "https://noboolpresents.com/shows/nikki-the-ruemates-brunch-january-02-2027-820300/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/nikki-the-ruemates-brunch-january-02-2027-820300/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/300/compressed/Nikkie_and_The_RueMates.jpg-2.jpg?1797464254",
             "tags": [
               "brunch",
@@ -3636,8 +3717,7 @@
             "name": "The Working Stiffs - Dinner",
             "dateTime": "2027-01-02T18:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Dinner performance by The Working Stiffs.",
-            "sourceUrl": "https://noboolpresents.com/shows/the-working-stiffs-dinner-january-02-2027-820305/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/the-working-stiffs-dinner-january-02-2027-820305/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/305/compressed/Working_Stiffs_NEW.jpg-2.jpg?1797464521",
             "tags": [
               "dinner",
@@ -3648,8 +3728,7 @@
             "name": "Sarah Morris - Brunch",
             "dateTime": "2027-01-03T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Sarah Morris.",
-            "sourceUrl": "https://noboolpresents.com/shows/sarah-morris-brunch-january-03-2027-820306/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/sarah-morris-brunch-january-03-2027-820306/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/306/compressed/Sarah_Morris_2021.jpg-2.jpg?1797464703",
             "tags": [
               "brunch",
@@ -3660,13 +3739,11 @@
             "name": "Charlie Parr",
             "dateTime": "2027-01-09T19:00:00",
             "venue": "Events at The Broadway",
-            "description": "Charlie Parr with Tony Polecastro.",
-            "sourceUrl": "https://noboolpresents.com/shows/charlie-parr-january-08-2027-799216/",
+            "description": "with Tony Polecastro",
+            "sourceUrl": "https://www.noboolpresents.com/shows/charlie-parr-january-08-2027-799216/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/799/216/compressed/Charlie_Parr_-_Live_from_the_Vault_-_2160_x_1080.jpg?1794260235",
             "tags": [
-              "blues",
               "concert",
-              "folk",
               "music"
             ]
           },
@@ -3674,8 +3751,7 @@
             "name": "Cornbread - Brunch",
             "dateTime": "2027-01-09T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Cornbread.",
-            "sourceUrl": "https://noboolpresents.com/shows/cornbread-brunch-january-09-2027-820309/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/cornbread-brunch-january-09-2027-820309/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/309/compressed/Untitled_Design-164.jpg?1797464970",
             "tags": [
               "brunch",
@@ -3686,8 +3762,7 @@
             "name": "Matthew Griswold - Dinner",
             "dateTime": "2027-01-09T18:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Dinner performance by Matthew Griswold.",
-            "sourceUrl": "https://noboolpresents.com/shows/matthew-griswold-dinner-january-09-2027-820311/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/matthew-griswold-dinner-january-09-2027-820311/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/311/compressed/Untitled_Design-165.jpg?1797465226",
             "tags": [
               "dinner",
@@ -3698,8 +3773,7 @@
             "name": "The Wandering Eye with guest TBD",
             "dateTime": "2027-01-10T19:30:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "The Wandering Eye with guest TBD.",
-            "sourceUrl": "https://noboolpresents.com/shows/the-wandering-eye-with-guest-tbd-january-09-2027-734002/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/the-wandering-eye-with-guest-tbd-january-09-2027-734002/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/734/002/compressed/270109-Theater-WanderingEye-2160x1080-Web.jpg?1795634135",
             "tags": [
               "concert",
@@ -3710,8 +3784,7 @@
             "name": "Nicholas David - Brunch",
             "dateTime": "2027-01-10T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Nicholas David.",
-            "sourceUrl": "https://noboolpresents.com/shows/nicholas-david-brunch-january-10-2027-820345/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/nicholas-david-brunch-january-10-2027-820345/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/345/compressed/Untitled_Design-166.jpg?1797470490",
             "tags": [
               "brunch",
@@ -3722,8 +3795,7 @@
             "name": "RISING VOICES - Feet & Bones: Songs for Winter Nights Brethren Bones • Six Feet Deep",
             "dateTime": "2027-01-15T19:00:00",
             "venue": "The Zen Arcade",
-            "description": "RISING VOICES - Feet & Bones: Songs for Winter Nights featuring Brethren Bones and Six Feet Deep.",
-            "sourceUrl": "https://noboolpresents.com/shows/rising-voices-feet-bones-songs-for-winter-nights-brethren-bones-six-feet-deep-january-14-2027-803556/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/rising-voices-feet-bones-songs-for-winter-nights-brethren-bones-six-feet-deep-january-14-2027-803556/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/803/556/compressed/270114-Zen-RisingVoices-2160x1080-TV_.jpg?1795100451",
             "tags": [
               "concert",
@@ -3734,12 +3806,10 @@
             "name": "A Holy Place To Be: Acoustic Bowie",
             "dateTime": "2027-01-16T19:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "A Holy Place To Be: Acoustic Bowie tribute performance.",
-            "sourceUrl": "https://noboolpresents.com/shows/a-holy-place-to-be-acoustic-bowie-january-15-2027-795737/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/a-holy-place-to-be-acoustic-bowie-january-15-2027-795737/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/795/737/compressed/270115-Hook-AcousticBowie-2160x1080-Website.jpg?1795627083",
             "tags": [
-              "Music",
-              "acoustic",
+              "concert",
               "music",
               "tribute"
             ]
@@ -3748,8 +3818,7 @@
             "name": "Red Apple Trio - Brunch",
             "dateTime": "2027-01-16T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Red Apple Trio.",
-            "sourceUrl": "https://noboolpresents.com/shows/red-apple-trio-brunch-january-16-2027-820348/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/red-apple-trio-brunch-january-16-2027-820348/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/348/compressed/Red_Apple_Trio.jpg.jpg?1797470663",
             "tags": [
               "brunch",
@@ -3760,8 +3829,7 @@
             "name": "Mary Cutrufellow - Brunch",
             "dateTime": "2027-01-17T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Mary Cutrufellow.",
-            "sourceUrl": "https://noboolpresents.com/shows/mary-cutrufellow-brunch-january-17-2027-820351/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/mary-cutrufellow-brunch-january-17-2027-820351/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/351/compressed/Untitled_Design-167.jpg?1797471028",
             "tags": [
               "brunch",
@@ -3772,8 +3840,7 @@
             "name": "Phishin' In THE DEAD OF WINTER with China Rider, About To Run",
             "dateTime": "2027-01-23T19:00:00",
             "venue": "The Hook and Ladder Theater",
-            "description": "Phishin' In THE DEAD OF WINTER with China Rider and About To Run.",
-            "sourceUrl": "https://noboolpresents.com/shows/phishin-in-the-dead-of-winter-with-china-rider-about-to-run-january-22-2027-758220/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/phishin-in-the-dead-of-winter-with-china-rider-about-to-run-january-22-2027-758220/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/758/220/compressed/270122-Theater-Phishin-Dead-Of-Winter-2160x1080-TV-Ticket-Web.jpg?1797015368",
             "tags": [
               "concert",
@@ -3785,11 +3852,32 @@
             "name": "Jeff Ray & The Stakes - Brunch",
             "dateTime": "2027-01-23T10:00:00",
             "venue": "Hell's Kitchen",
-            "description": "Brunch performance by Jeff Ray & The Stakes.",
-            "sourceUrl": "https://noboolpresents.com/shows/jeff-ray-the-stakes-brunch-january-23-2027-820352/",
+            "sourceUrl": "https://www.noboolpresents.com/shows/jeff-ray-the-stakes-brunch-january-23-2027-820352/",
             "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/352/compressed/JeffRay.jpg-2.jpg?1797471188",
             "tags": [
               "brunch",
+              "music"
+            ]
+          },
+          {
+            "name": "Bobby J's West Bank Social Club - Dinner",
+            "dateTime": "2027-01-23T18:00:00",
+            "venue": "Hell's Kitchen",
+            "sourceUrl": "https://www.noboolpresents.com/shows/bobby-j-s-west-bank-social-club-dinner-january-23-2027-820355/",
+            "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/355/compressed/Bobby_J.jpg.jpg?1797473044",
+            "tags": [
+              "dinner",
+              "music"
+            ]
+          },
+          {
+            "name": "The Stinging Nettles with Jesse and The Jay Boys Family Band",
+            "dateTime": "2027-01-24T18:00:00",
+            "venue": "The Zen Arcade",
+            "sourceUrl": "https://www.noboolpresents.com/shows/the-stinging-nettles-with-jesse-and-the-jay-boys-family-band-january-23-2027-816070/",
+            "imageUrl": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/816/070/compressed/Untitled_Design-159.jpg?1797439098",
+            "tags": [
+              "concert",
               "music"
             ]
           }
@@ -3798,11 +3886,6 @@
     },
     "Hennepin Arts": {
       "runs": [
-        {
-          "at": "2026-12-04T12:08:29Z",
-          "count": 83,
-          "status": "ok"
-        },
         {
           "at": "2026-12-05T12:02:15Z",
           "count": 83,
@@ -3867,28 +3950,32 @@
           "at": "2026-12-17T12:01:54Z",
           "count": 83,
           "status": "ok"
+        },
+        {
+          "at": "2026-12-18T12:05:49Z",
+          "count": 83,
+          "status": "ok"
         }
       ],
       "consecutive_empty": 0,
       "last_known_good": {
-        "at": "2026-12-17T12:01:54Z",
+        "at": "2026-12-18T12:05:49Z",
         "events": [
           {
             "name": "In The Christmas Mood with The Glenn Miller Orchestra",
             "dateTime": "2026-12-01T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-glenn-miller-orchestra-in-the-christmas-mood-2026",
             "tags": [
               "Music",
               "holiday",
-              "music",
-              "orchestra"
+              "music"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-03T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -3898,7 +3985,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-03T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -3908,19 +3995,18 @@
           {
             "name": "NUTCRACKER! Magical Christmas Ballet",
             "dateTime": "2026-12-04T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/nutcracker-magical-christmas-ballet",
             "tags": [
               "Theater",
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-04T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -3930,7 +4016,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-04T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -3940,7 +4026,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-04T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -3950,7 +4036,7 @@
           {
             "name": "The New Standards Holiday Show",
             "dateTime": "2026-12-04T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-new-standards-holiday-show-2026",
             "tags": [
               "holiday",
@@ -3960,19 +4046,18 @@
           {
             "name": "NUTCRACKER! Magical Christmas Ballet",
             "dateTime": "2026-12-05T13:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/nutcracker-magical-christmas-ballet",
             "tags": [
               "Theater",
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The New Standards Holiday Show",
             "dateTime": "2026-12-05T16:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-new-standards-holiday-show-2026",
             "tags": [
               "holiday",
@@ -3982,7 +4067,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-05T16:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -3992,19 +4077,18 @@
           {
             "name": "NUTCRACKER! Magical Christmas Ballet",
             "dateTime": "2026-12-05T17:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/nutcracker-magical-christmas-ballet",
             "tags": [
               "Theater",
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-05T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4014,7 +4098,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-05T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4024,7 +4108,7 @@
           {
             "name": "Christopher Titus, \"Doomed to Repeat\"",
             "dateTime": "2026-12-05T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/christopher-titus-doomed-to-repeat-2026",
             "tags": [
               "comedy"
@@ -4033,7 +4117,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-05T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4043,7 +4127,7 @@
           {
             "name": "The New Standards Holiday Show",
             "dateTime": "2026-12-05T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-new-standards-holiday-show-2026",
             "tags": [
               "holiday",
@@ -4053,7 +4137,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-06T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4063,10 +4147,9 @@
           {
             "name": "The Jinkx & DeLa Holiday Show",
             "dateTime": "2026-12-08T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-jinkx-and-dela-holiday-show-2026",
             "tags": [
-              "comedy",
               "drag",
               "holiday"
             ]
@@ -4074,7 +4157,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-09T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4084,7 +4167,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-10T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4094,7 +4177,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-10T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4104,17 +4187,17 @@
           {
             "name": "Lucy Darling of the Holidays",
             "dateTime": "2026-12-11T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/lucy-darling-2026",
             "tags": [
-              "comedy",
-              "holiday"
+              "holiday",
+              "theater"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-11T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4124,7 +4207,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-11T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4134,7 +4217,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-11T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4144,7 +4227,7 @@
           {
             "name": "Bluey's Big Play",
             "dateTime": "2026-12-12T11:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/blueys-big-play-2026",
             "tags": [
               "family",
@@ -4154,7 +4237,7 @@
           {
             "name": "Bluey's Big Play",
             "dateTime": "2026-12-12T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/blueys-big-play-2026",
             "tags": [
               "family",
@@ -4164,18 +4247,17 @@
           {
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-12T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-12T16:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4185,28 +4267,27 @@
           {
             "name": "Lucy Darling of the Holidays",
             "dateTime": "2026-12-12T17:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/lucy-darling-2026",
             "tags": [
-              "comedy",
-              "holiday"
+              "holiday",
+              "theater"
             ]
           },
           {
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-12T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-12T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4216,7 +4297,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-12T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4226,7 +4307,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-12T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4236,17 +4317,17 @@
           {
             "name": "Lucy Darling of the Holidays",
             "dateTime": "2026-12-12T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/lucy-darling-2026",
             "tags": [
-              "comedy",
-              "holiday"
+              "holiday",
+              "theater"
             ]
           },
           {
             "name": "Bluey's Big Play",
             "dateTime": "2026-12-13T11:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/blueys-big-play-2026",
             "tags": [
               "family",
@@ -4256,7 +4337,7 @@
           {
             "name": "Bluey's Big Play",
             "dateTime": "2026-12-13T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/blueys-big-play-2026",
             "tags": [
               "family",
@@ -4266,7 +4347,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-13T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4276,28 +4357,27 @@
           {
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-13T15:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "Lucy Darling of the Holidays",
             "dateTime": "2026-12-13T15:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/lucy-darling-2026",
             "tags": [
-              "comedy",
-              "holiday"
+              "holiday",
+              "theater"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-13T17:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4307,17 +4387,17 @@
           {
             "name": "Lucy Darling of the Holidays",
             "dateTime": "2026-12-13T18:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/lucy-darling-2026",
             "tags": [
-              "comedy",
-              "holiday"
+              "holiday",
+              "theater"
             ]
           },
           {
             "name": "The Unauthorized Hallmark(ish) Parody Musical",
             "dateTime": "2026-12-14T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-unauthorized-hallmark-ish-parody-musical-2026",
             "tags": [
               "Theater",
@@ -4329,7 +4409,7 @@
           {
             "name": "The Unauthorized Hallmark(ish) Parody Musical",
             "dateTime": "2026-12-15T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-unauthorized-hallmark-ish-parody-musical-2026",
             "tags": [
               "Theater",
@@ -4341,7 +4421,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-16T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4351,7 +4431,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-17T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4361,7 +4441,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-17T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4371,7 +4451,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-18T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4381,7 +4461,7 @@
           {
             "name": "The MeatEater Christmas Tour",
             "dateTime": "2026-12-18T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-meateater-christmas-tour-2026",
             "tags": [
               "holiday",
@@ -4392,7 +4472,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-18T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4402,7 +4482,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-18T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4412,18 +4492,17 @@
           {
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-19T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-19T16:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4433,18 +4512,17 @@
           {
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-19T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-19T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4454,7 +4532,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-19T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4464,7 +4542,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-19T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4474,7 +4552,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-20T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4484,18 +4562,17 @@
           {
             "name": "Loyce Houlton's Nutcracker Fantasy",
             "dateTime": "2026-12-20T15:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
             "tags": [
               "ballet",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-20T17:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4505,7 +4582,7 @@
           {
             "name": "Sounds of Blackness: The Night Before Christmas Concert",
             "dateTime": "2026-12-20T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/sounds-of-blackness-the-night-before-christmas-concert-2026",
             "tags": [
               "concert",
@@ -4517,7 +4594,7 @@
           {
             "name": "A Very Die Hard Christmas",
             "dateTime": "2026-12-20T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/a-very-die-hard-christmas-2026",
             "tags": [
               "comedy",
@@ -4527,18 +4604,17 @@
           {
             "name": "Cirque Dreams Holidaze",
             "dateTime": "2026-12-22T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
             "tags": [
               "circus",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-22T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4548,40 +4624,37 @@
           {
             "name": "Cirque Dreams Holidaze",
             "dateTime": "2026-12-23T15:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
             "tags": [
               "circus",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "Cirque Dreams Holidaze",
             "dateTime": "2026-12-23T19:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
             "tags": [
               "circus",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "Cirque Dreams Holidaze",
             "dateTime": "2026-12-24T11:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
             "tags": [
               "circus",
-              "family",
               "holiday"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-26T16:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4591,7 +4664,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-26T17:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4601,7 +4674,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-26T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4611,7 +4684,7 @@
           {
             "name": "Family Dinner 2026",
             "dateTime": "2026-12-26T20:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/family-dinner-2026",
             "tags": [
               "holiday",
@@ -4621,7 +4694,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-27T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4631,7 +4704,7 @@
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-27T17:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4641,37 +4714,37 @@
           {
             "name": "Buena Vista Social Club™",
             "dateTime": "2026-12-29T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/buena-vista-social-club-2026",
             "tags": [
-              "broadway",
+              "concert",
               "music"
             ]
           },
           {
             "name": "Buena Vista Social Club™",
             "dateTime": "2026-12-30T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/buena-vista-social-club-2026",
             "tags": [
-              "broadway",
+              "concert",
               "music"
             ]
           },
           {
             "name": "Buena Vista Social Club™",
             "dateTime": "2026-12-31T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/buena-vista-social-club-2026",
             "tags": [
-              "broadway",
+              "concert",
               "music"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2026-12-31T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4681,27 +4754,27 @@
           {
             "name": "Buena Vista Social Club™",
             "dateTime": "2027-01-01T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/buena-vista-social-club-2026",
             "tags": [
-              "broadway",
+              "concert",
               "music"
             ]
           },
           {
             "name": "Buena Vista Social Club™",
             "dateTime": "2027-01-02T14:00:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/buena-vista-social-club-2026",
             "tags": [
-              "broadway",
+              "concert",
               "music"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2027-01-02T16:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
@@ -4711,17 +4784,17 @@
           {
             "name": "Buena Vista Social Club™",
             "dateTime": "2027-01-02T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/buena-vista-social-club-2026",
             "tags": [
-              "broadway",
+              "concert",
               "music"
             ]
           },
           {
             "name": "The Little Bummer Boy",
             "dateTime": "2027-01-02T19:30:00",
-            "venue": "Hennepin Theatre District",
+            "venue": "Hennepin Arts",
             "sourceUrl": "https://hennepinarts.org/events/the-little-bummer-boy-2026-2027",
             "tags": [
               "holiday",
