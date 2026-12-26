@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-24T12:01:48Z",
+  "run_at": "2026-12-25T12:01:40Z",
   "total_sources": 9,
   "succeeded": 9,
   "empty": 0,
   "failed": 0,
   "fallback_used": 0,
-  "fresh_events": 320,
-  "final_events": 57,
+  "fresh_events": 332,
+  "final_events": 67,
   "wrote_events_json": true,
   "published": true,
   "overall_status": "healthy",
@@ -15,11 +15,11 @@
       "name": "331 Club",
       "status": "ok",
       "fresh_count": 71,
-      "final_count": 9,
+      "final_count": 10,
       "baseline": 69,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 75.43,
+      "duration_s": 29.39,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -27,12 +27,12 @@
     {
       "name": "Bandsintown Minneapolis",
       "status": "ok",
-      "fresh_count": 36,
-      "final_count": 8,
-      "baseline": 39,
+      "fresh_count": 44,
+      "final_count": 9,
+      "baseline": 43,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 20.95,
+      "duration_s": 18.87,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -45,7 +45,7 @@
       "baseline": 19,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 7.71,
+      "duration_s": 28.69,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -54,11 +54,11 @@
       "name": "Hennepin Arts",
       "status": "ok",
       "fresh_count": 83,
-      "final_count": 4,
+      "final_count": 3,
       "baseline": 83,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 65.61,
+      "duration_s": 68.82,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -66,12 +66,12 @@
     {
       "name": "Minneapolis Events",
       "status": "ok",
-      "fresh_count": 20,
-      "final_count": 11,
+      "fresh_count": 26,
+      "final_count": 13,
       "baseline": 26,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 15.12,
+      "duration_s": 46.56,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -79,12 +79,12 @@
     {
       "name": "Minneapolis.org Events",
       "status": "ok",
-      "fresh_count": 21,
-      "final_count": 3,
+      "fresh_count": 18,
+      "final_count": 1,
       "baseline": 21,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 37.02,
+      "duration_s": 15.84,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -92,12 +92,12 @@
     {
       "name": "Nobool Presents",
       "status": "ok",
-      "fresh_count": 36,
-      "final_count": 6,
+      "fresh_count": 37,
+      "final_count": 7,
       "baseline": 35,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 43.5,
+      "duration_s": 37.38,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -106,11 +106,11 @@
       "name": "Songkick Minneapolis",
       "status": "ok",
       "fresh_count": 33,
-      "final_count": 16,
+      "final_count": 23,
       "baseline": 32,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 41.69,
+      "duration_s": 46.45,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -119,11 +119,11 @@
       "name": "The Current Events",
       "status": "ok",
       "fresh_count": 1,
-      "final_count": 0,
+      "final_count": 1,
       "baseline": 2,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 24.91,
+      "duration_s": 33.99,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -135,17 +135,17 @@
     "violations": [],
     "stats": {
       "new": {
+        "count": 67,
+        "unique_venues": 33,
+        "top_venue": "331 Club",
+        "top_venue_share": 0.14925373134328357,
+        "source_url_density": 1.0
+      },
+      "previous": {
         "count": 57,
         "unique_venues": 33,
         "top_venue": "331 Club",
         "top_venue_share": 0.15789473684210525,
-        "source_url_density": 1.0
-      },
-      "previous": {
-        "count": 41,
-        "unique_venues": 20,
-        "top_venue": "331 Club",
-        "top_venue_share": 0.21951219512195122,
         "source_url_density": 1.0
       }
     }
