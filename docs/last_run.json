@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-25T12:01:40Z",
+  "run_at": "2026-12-26T12:02:02Z",
   "total_sources": 9,
   "succeeded": 9,
   "empty": 0,
   "failed": 0,
   "fallback_used": 0,
-  "fresh_events": 332,
-  "final_events": 67,
+  "fresh_events": 329,
+  "final_events": 72,
   "wrote_events_json": true,
   "published": true,
   "overall_status": "healthy",
@@ -14,12 +14,12 @@
     {
       "name": "331 Club",
       "status": "ok",
-      "fresh_count": 71,
-      "final_count": 10,
+      "fresh_count": 65,
+      "final_count": 12,
       "baseline": 69,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 29.39,
+      "duration_s": 26.28,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -27,12 +27,12 @@
     {
       "name": "Bandsintown Minneapolis",
       "status": "ok",
-      "fresh_count": 44,
-      "final_count": 9,
-      "baseline": 43,
+      "fresh_count": 45,
+      "final_count": 8,
+      "baseline": 44,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 18.87,
+      "duration_s": 78.19,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -45,7 +45,7 @@
       "baseline": 19,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 28.69,
+      "duration_s": 35.3,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -58,7 +58,7 @@
       "baseline": 83,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 68.82,
+      "duration_s": 43.73,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -67,11 +67,11 @@
       "name": "Minneapolis Events",
       "status": "ok",
       "fresh_count": 26,
-      "final_count": 13,
+      "final_count": 14,
       "baseline": 26,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 46.56,
+      "duration_s": 49.43,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -79,12 +79,12 @@
     {
       "name": "Minneapolis.org Events",
       "status": "ok",
-      "fresh_count": 18,
+      "fresh_count": 22,
       "final_count": 1,
       "baseline": 21,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 15.84,
+      "duration_s": 59.2,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -92,12 +92,12 @@
     {
       "name": "Nobool Presents",
       "status": "ok",
-      "fresh_count": 37,
-      "final_count": 7,
-      "baseline": 35,
+      "fresh_count": 36,
+      "final_count": 10,
+      "baseline": 36,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 37.38,
+      "duration_s": 85.1,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -105,12 +105,12 @@
     {
       "name": "Songkick Minneapolis",
       "status": "ok",
-      "fresh_count": 33,
+      "fresh_count": 32,
       "final_count": 23,
       "baseline": 32,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 46.45,
+      "duration_s": 12.66,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -123,7 +123,7 @@
       "baseline": 2,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 33.99,
+      "duration_s": 3.15,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -135,17 +135,17 @@
     "violations": [],
     "stats": {
       "new": {
+        "count": 72,
+        "unique_venues": 35,
+        "top_venue": "331 Club",
+        "top_venue_share": 0.16666666666666666,
+        "source_url_density": 1.0
+      },
+      "previous": {
         "count": 67,
         "unique_venues": 33,
         "top_venue": "331 Club",
         "top_venue_share": 0.14925373134328357,
-        "source_url_density": 1.0
-      },
-      "previous": {
-        "count": 57,
-        "unique_venues": 33,
-        "top_venue": "331 Club",
-        "top_venue_share": 0.15789473684210525,
         "source_url_density": 1.0
       }
     }
