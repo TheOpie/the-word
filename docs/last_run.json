@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-28T12:02:06Z",
+  "run_at": "2026-12-29T12:01:55Z",
   "total_sources": 9,
   "succeeded": 8,
   "empty": 0,
   "failed": 0,
   "fallback_used": 1,
-  "fresh_events": 275,
-  "final_events": 74,
+  "fresh_events": 287,
+  "final_events": 75,
   "wrote_events_json": true,
   "published": true,
   "overall_status": "degraded",
@@ -14,12 +14,12 @@
     {
       "name": "331 Club",
       "status": "ok",
-      "fresh_count": 62,
-      "final_count": 13,
+      "fresh_count": 60,
+      "final_count": 5,
       "baseline": 69,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 93.85,
+      "duration_s": 81.34,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -29,11 +29,11 @@
       "status": "fallback",
       "fresh_count": 0,
       "final_count": 4,
-      "baseline": 44,
+      "baseline": 45,
       "used_fallback": true,
       "attempts": 2,
-      "duration_s": 42.31,
-      "consecutive_empty": 1,
+      "duration_s": 62.41,
+      "consecutive_empty": 2,
       "error": null,
       "dropped_count": 0
     },
@@ -45,7 +45,7 @@
       "baseline": 19,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 38.38,
+      "duration_s": 8.55,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -58,7 +58,7 @@
       "baseline": 83,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 30.5,
+      "duration_s": 36.04,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -66,12 +66,12 @@
     {
       "name": "Minneapolis Events",
       "status": "ok",
-      "fresh_count": 24,
-      "final_count": 16,
-      "baseline": 24,
+      "fresh_count": 26,
+      "final_count": 18,
+      "baseline": 25,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 57.06,
+      "duration_s": 61.78,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -79,12 +79,12 @@
     {
       "name": "Minneapolis.org Events",
       "status": "ok",
-      "fresh_count": 16,
+      "fresh_count": 20,
       "final_count": 0,
       "baseline": 21,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 40.33,
+      "duration_s": 63.81,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -97,7 +97,7 @@
       "baseline": 36,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 29.32,
+      "duration_s": 53.61,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -106,11 +106,11 @@
       "name": "Songkick Minneapolis",
       "status": "ok",
       "fresh_count": 32,
-      "final_count": 29,
+      "final_count": 28,
       "baseline": 32,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 15.26,
+      "duration_s": 13.04,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -118,12 +118,12 @@
     {
       "name": "The Current Events",
       "status": "ok",
-      "fresh_count": 2,
-      "final_count": 2,
+      "fresh_count": 10,
+      "final_count": 10,
       "baseline": 2,
       "used_fallback": false,
       "attempts": 1,
-      "duration_s": 2.62,
+      "duration_s": 31.13,
       "consecutive_empty": 0,
       "error": null,
       "dropped_count": 0
@@ -135,17 +135,17 @@
     "violations": [],
     "stats": {
       "new": {
+        "count": 75,
+        "unique_venues": 39,
+        "top_venue": "Dakota",
+        "top_venue_share": 0.10666666666666667,
+        "source_url_density": 1.0
+      },
+      "previous": {
         "count": 74,
         "unique_venues": 39,
         "top_venue": "331 Club",
         "top_venue_share": 0.17567567567567569,
-        "source_url_density": 1.0
-      },
-      "previous": {
-        "count": 70,
-        "unique_venues": 38,
-        "top_venue": "331 Club",
-        "top_venue_share": 0.18571428571428572,
         "source_url_density": 1.0
       }
     }
